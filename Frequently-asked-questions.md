@@ -13,9 +13,10 @@
 ## What is .NET Core?
 .NET Core is a suite of tools that allow the same .NET code to run on a variety of operating systems. It is similar to Mono.
 
+[.NET Core on GitHub](https://github.com/dotnet/core)
+
 ## What operating systems does SerialDisk support?
-SerialDisk will run on all operating systems supported by .NET Core. 
-https://github.com/dotnet/core/blob/master/release-notes/3.0/3.0-supported-os.md
+SerialDisk will run on all [operating systems supported by .NET Core.](https://github.com/dotnet/core/blob/master/release-notes/3.0/3.0-supported-os.md)
 
 However, serial port support is not yet implemented in MacOS so SerialDisk will not work on this OS.
 
