@@ -18,7 +18,7 @@
 ## What operating systems does SerialDisk support?
 SerialDisk will run on all [operating systems supported by .NET Core.](https://github.com/dotnet/core/blob/master/release-notes/3.0/3.0-supported-os.md)
 
-However, serial port support is not yet implemented in MacOS so SerialDisk will not work on this OS.
+However, serial port support is not yet implemented in MacOS so SerialDisk will not work on this OS. It it likely to be implemented in the future though, so if this is important to you then [let Microsoft know.](https://github.com/dotnet/core/issues)
 
 ## I don't want to / can't install the .NET Core runtime.
 A "portable" version of SerialDisk is available which does not require the installtion of the .NET Core runtime library, but it is is **far** larger than the non-portable version.
