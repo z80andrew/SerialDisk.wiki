@@ -25,20 +25,20 @@ Run SerialDisk.TOS (SERIALDI.TOS) from the floppy disk. It will return to the de
 ### PC
 Extract SerialDisk to a folder and open a command prompt / terminal. 
 
-Run SerialDisk --h to view available parameters and the serial ports present on the PC.
+Run `SerialDisk --h` to view available parameters and the serial ports present on the PC.
 
-SerialDisk.exe [Options] [virtual_disk_path]
+`SerialDisk.exe [Options] [virtual_disk_path]`
 
 Options (example):  
---disk-size <disk_size_in_MiB> (31)  
---port [port_name] (COM1)  
---baud-rate <baud_rate> (9600)  
---data-bits <data_bits> (8)  
---stop-bits [None|One|Two|OnePointFive] (One)  
---parity [None|Odd|Even|Mark|Space] (None)  
---handshake [None|XOnXOff|RequestToSend|RequestToSendXOnXOff] (RequestToSend)  
---logging-level [Verbose|Info|Warn|Error] (Verbose)  
---log-filename [log_file_name]  
+`--disk-size <disk_size_in_MiB> (31)`  
+`--port [port_name] (COM1)`  
+`--baud-rate <baud_rate> (9600)`  
+`--data-bits <data_bits> (8)`  
+`--stop-bits [None|One|Two|OnePointFive] (One)`  
+`--parity [None|Odd|Even|Mark|Space] (None)`  
+`--handshake [None|XOnXOff|RequestToSend|RequestToSendXOnXOff] (RequestToSend)`  
+`--logging-level [Verbose|Info|Warn|Error] (Verbose)`  
+`--log-filename [log_file_name]`  
 
 While SerialDisk is running, open the M drive on the Atari ST and you should be presented with the contents of your chosen PC directory.
 
