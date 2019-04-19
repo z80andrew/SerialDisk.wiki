@@ -1,5 +1,3 @@
-# User guide
-
 ## Prerequisites
 Software
 * SerialDisk PC binaries
