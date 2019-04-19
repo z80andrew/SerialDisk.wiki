@@ -55,7 +55,7 @@ This will be very slow, but is enough to check that everything has been set up c
 ### XCONTROL serial port control panel
 XCONTROL provides a simple way to change the configuration of the serial port on the Atari ST. Baud rate can be set as high as 19200bps on an ST or STe.
 
-Copy XCONT.ACC or XCONT_UK.ACC and MODEM.CPX to the root directory of the floppy disk and restart the Atari ST.  
+Copy XCONTROL.ACC (for USA) or XCONT_UK.ACC (for UK) and MODEM.CPX to the root directory of the floppy disk and restart the Atari ST.  
 In the GEM "Desk" menu there will now be a "Control Panel" option. This control panel has a Modem Setup option where you can configure the serial port.
 
 ### Serial port driver HS-MODEM
