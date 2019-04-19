@@ -108,4 +108,6 @@ Options (example):
 `--logging-level [Verbose|Info|Warn|Error] (Verbose)`  
 `--log-filename [log_file_name]`  
 
+The baud rate, data bits, stop bits, parity and handshake must match the settings on the Atari ST.
+
 While SerialDisk is running, open the M drive on the Atari ST and you should be presented with the contents of your chosen PC directory.
