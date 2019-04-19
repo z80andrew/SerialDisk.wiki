@@ -43,7 +43,7 @@ Options (example):
 While SerialDisk is running, open the M drive on the Atari ST and you should be presented with the contents of your chosen PC directory.
 
 By default, the Atari ST will be configured to use:  
-* Baud rate: 9600
+* Baud rate: 9600bps
 * Data bits: 8
 * Stop bits: 1
 * Parity: None
@@ -52,3 +52,51 @@ By default, the Atari ST will be configured to use:
 This will be very slow, but is enough to check that everything has been set up correctly. To get more throughput and stability, additional configuration is needed on the Atari ST.
 
 ## Additional setup (recommended)
+### XCONTROL serial port control panel
+XCONTROL provides a simple way to change the configuration of the serial port on the Atari ST. Baud rate can be set as high as 19200bps on an ST or STe.
+
+Copy XCONT.ACC or XCONT_UK.ACC and MODEM.CPX to the root directory of the floppy disk and restart the Atari ST.  
+In the GEM "Desk" menu there will now be a "Control Panel" option. This control panel has a Modem Setup option where you can configure the serial port.
+
+### Serial port driver HS-MODEM
+From [http://members.optusnet.com.au/toxicoh/software.htm#modem]()
+
+The original Atari ST came out in 1985 with an MFP chip, when even 14400bps modems were a dream. Naturally the modem routines in TOS were optimised for slower modems of the day.
+Later models like the MegaSTe, TT, and Falcon had an SCC chip capable of up to 153600bps using the Modem 2 port.
+
+Shareware replacement modem routine SERFX20 works to speed up downloads on original Atari ST, but is old.
+
+The newer HS-MODEM package allows a regular ST to get up to 19200bps connections, but is tricky to set up (it's in German). You'll need a hardware upgrade to get better modem speeds.
+
+Put DRVIN.PRG into the AUTO folder followed by the MFP.PRG (use SCC.PRG with MegaSTe, TT, or Falcon).
+
+DRVIN.PRG has two user options. FASTINT should be "on", EXOPEN "off".
+
+"Drag and drop" the MFP.PRG (or SCC.PRG) onto SETTER.PRG to configure the driver:
+
+Atari World recommended setting for a standard ST (MFP.PRG):  
+
+| Option | Value         |
+|--------|---------------|
+| RSVE   | N             |
+| HISP   | N             |
+| REPL   | U (six times) |
+| DTR    | Y             |
+| RBL    | 16384         |
+| TBL    | 8192          |
+
+Atari World recommended setting for MegaSTe and Falcon (SCC.PRG):  
+
+| Option | Value |
+| ------ | ----- |
+| M2TT   | U     |
+| M1EMU  | U     |
+| LANBIT | N     |
+| LANEXT | N     |
+| LAN_S2 | U     |
+| DTRM2  | Y     |
+| DTRS2  | Y     |
+| RBLM2  | 16384 |
+| TBLM2  | 8192  |
+| RBLS2  | 16    |
+| TBLS2  | 16    |
