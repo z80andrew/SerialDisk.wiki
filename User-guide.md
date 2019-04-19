@@ -1,3 +1,8 @@
+[Prerequisites](#Prerequisites)
+[Setup](#Setup)
+[Additional setup](#additional-setup-recommended)
+[Usage](#Usage)
+
 ## Prerequisites
 Software
 * SerialDisk PC binaries
@@ -22,26 +27,6 @@ If you save your desktop using the Options menu, you won't have to do this again
 
 Run SerialDisk.TOS (SERIALDI.TOS) from the floppy disk. It will return to the desktop when it has loaded.
 
-### PC
-Extract SerialDisk to a folder and open a command prompt / terminal. 
-
-Run `SerialDisk --h` to view available parameters and the serial ports present on the PC.
-
-`SerialDisk.exe [Options] [virtual_disk_path]`
-
-Options (example):  
-`--disk-size <disk_size_in_MiB> (31)`  
-`--port [port_name] (COM1)`  
-`--baud-rate <baud_rate> (9600)`  
-`--data-bits <data_bits> (8)`  
-`--stop-bits [None|One|Two|OnePointFive] (One)`  
-`--parity [None|Odd|Even|Mark|Space] (None)`  
-`--handshake [None|XOnXOff|RequestToSend|RequestToSendXOnXOff] (RequestToSend)`  
-`--logging-level [Verbose|Info|Warn|Error] (Verbose)`  
-`--log-filename [log_file_name]`  
-
-While SerialDisk is running, open the M drive on the Atari ST and you should be presented with the contents of your chosen PC directory.
-
 By default, the Atari ST will be configured to use:  
 * Baud rate: 9600bps
 * Data bits: 8
@@ -50,6 +35,9 @@ By default, the Atari ST will be configured to use:
 * Handshake: None
 
 This will be very slow, but is enough to check that everything has been set up correctly. To get more throughput and stability, additional configuration is needed on the Atari ST.
+
+### PC
+Extract SerialDisk to a folder.  
 
 ## Additional setup (recommended)
 ### XCONTROL serial port control panel
@@ -101,3 +89,23 @@ Atari World recommended setting for MegaSTe and Falcon (SCC.PRG):
 | TBLM2  | 8192  |
 | RBLS2  | 16    |
 | TBLS2  | 16    |
+
+## Usage
+SerialDisk must be run from a command prompt / terminal. 
+
+Run `SerialDisk --h` to view available parameters and the serial ports present on the PC.
+
+`SerialDisk.exe [Options] [virtual_disk_path]`
+
+Options (example):  
+`--disk-size <disk_size_in_MiB> (31)`  
+`--port [port_name] (COM1)`  
+`--baud-rate <baud_rate> (9600)`  
+`--data-bits <data_bits> (8)`  
+`--stop-bits [None|One|Two|OnePointFive] (One)`  
+`--parity [None|Odd|Even|Mark|Space] (None)`  
+`--handshake [None|XOnXOff|RequestToSend|RequestToSendXOnXOff] (RequestToSend)`  
+`--logging-level [Verbose|Info|Warn|Error] (Verbose)`  
+`--log-filename [log_file_name]`  
+
+While SerialDisk is running, open the M drive on the Atari ST and you should be presented with the contents of your chosen PC directory.
