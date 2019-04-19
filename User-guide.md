@@ -1,7 +1,9 @@
-[Prerequisites](#Prerequisites)
-[Setup](#Setup)
-[Additional setup](#additional-setup-recommended)
-[Usage](#Usage)
+| Contents  |
+| --------- |
+| [Prerequisites](#Prerequisites) |
+| [Setup](#Setup) |
+| [Additional setup](#additional-setup-recommended) |
+| [Usage](#Usage) |
 
 ## Prerequisites
 Software
