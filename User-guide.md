@@ -27,16 +27,28 @@ Extract SerialDisk to a folder and open a command prompt / terminal.
 
 Run SerialDisk --h to view available parameters and the serial ports present on the PC.
 
-The program usage is as follows:
+SerialDisk.exe [Options] [virtual_disk_path]
 
-SerialDisk.exe --port=<serial_port_name> [Options] [<virtual_disk_path>]
+Options (example):  
+--disk-size <disk_size_in_MiB> (31)  
+--port [port_name] (COM1)  
+--baud-rate <baud_rate> (9600)  
+--data-bits <data_bits> (8)  
+--stop-bits [None|One|Two|OnePointFive] (One)  
+--parity [None|Odd|Even|Mark|Space] (None)  
+--handshake [None|XOnXOff|RequestToSend|RequestToSendXOnXOff] (RequestToSend)  
+--logging-level [Verbose|Info|Warn|Error] (Verbose)  
+--log-filename [log_file_name]  
 
-Options (default):
---disk-size=<disk_size_in_mb> (128)
---baud-rate=<baud_rate> (115200)
---parity=[N|O|E|M|S] (N)
---stop-bits=[N|1|1.5|2] (1)
---data-bits=<data_bits> (8)
---handshake=[None|RTS|RTS_Xon_Xoff|Xon_Xoff] (RTS)
---verbosity=[0|1|2] (0)
+While SerialDisk is running, open the M drive on the Atari ST and you should be presented with the contents of your chosen PC directory.
 
+By default, the Atari ST will be configured to use:  
+* Baud rate: 9600
+* Data bits: 8
+* Stop bits: 1
+* Parity: None
+* Handshake: None
+
+This will be very slow, but is enough to check that everything has been set up correctly. To get more throughput and stability, additional configuration is needed on the Atari ST.
+
+## Additional setup (recommended)
