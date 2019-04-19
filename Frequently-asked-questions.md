@@ -1,5 +1,3 @@
-# FAQs
-
 [What is .NET Core?](#what-is-net-core)
 
 [What operating systems does SerialDisk support?](#what-operating-systems-does-serialdisk-support)
