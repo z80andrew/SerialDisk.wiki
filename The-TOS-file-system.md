@@ -1,7 +1,7 @@
 ## Specifying disk size
 Two important parameters in the BPB are the number of bytes per sector (BPS) and the number of
 sectors per cluster (SPC). They are interpreted differently by TOS and DOS/FAT but together they
-define the notion of Logical Sector1  
+define the notion of Logical Sector1.  
 
 
 On a TOS file system a Logical Sector = BPS and can range from 1024 to 81922 Bytes and the SPC is always equal to 2. On a DOS/FAT file system a Logical Sector = BPS * SPC. The BPS is always 512 bytes but the SPC can range from 2 to 128 resulting to logical sector of 1024 to 65536 Bytes. Therefore we can see that the two file systems use a
@@ -18,10 +18,16 @@ On DOS/FAT file system the number of sectors can be stored as a 32-bit quantity 
 ## Cluster values
 Cluster values are slightly different to DOS FAT16.  
 
-0 Unused cluster  
-0xFFF0 - 0xFFF7  Bad sector in cluster or reserved cluster  
-0xFFF8 – 0xFFFF  End of file  
+| value          | meaning               |
+| -------------- | -------------------   |
+|          0x0000|  free cluster         |
+|          0x0001|  (impossible)         |
+| 0x0002 - 0x7FFF|  next cluster number  |
+| 0x8000 - 0xFFEF|  (impossible)         |
+| 0xFFF0 - 0xFFF7|  bad sector           |
+| 0xFFF8 - 0xFFFF|  end of cluster chain |
 
 ***
-References
-http://joo.kie.sk/wp-content/uploads/2013/05/Atari_HD_File_Sytem_Reference_Guide.pdf
+References  
+http://joo.kie.sk/wp-content/uploads/2013/05/Atari_HD_File_Sytem_Reference_Guide.pdf  
+https://archive.org/details/Atari_GEMDOS_Reference_Manual_Apr_4_1986  
