@@ -1,16 +1,3 @@
-## Command-line parameters
-
-`SerialDisk parameters (example):`  
-`--disk-size <disk_size_in_MiB> (31)`  
-`--port [port_name] (COM1)`  
-`--baud-rate <baud_rate> (9600)`  
-`--data-bits <data_bits> (8)`  
-`--stop-bits [None|One|Two|OnePointFive] (One)`  
-`--parity [None|Odd|Even|Mark|Space] (None)`  
-`--handshake [None|XOnXOff|RequestToSend|RequestToSendXOnXOff] (RequestToSend)`  
-`--logging-level [Verbose|Info|Warn|Error] (Verbose)`  
-`--log-filename [log_file_name]`  
-
 ## Configuration
 
 SerialDisk will look for its settings in the following locations in turn. Any settings provided in a lower level will override those above it.
@@ -55,3 +42,18 @@ An optional configuration file name serialdisk.config can be created in the same
 ```  
 The values given in this file will override the application defaults.  
 Command-line parameters will override the values in the configuration file.
+
+### Command-line parameters  
+
+These values have the highest precedence and will override any other specified configuration options.  
+
+`SerialDisk parameters (example):`  
+`--disk-size <disk_size_in_MiB> (31)`  
+`--port [port_name] (COM1)`  
+`--baud-rate <baud_rate> (9600)`  
+`--data-bits <data_bits> (8)`  
+`--stop-bits [None|One|Two|OnePointFive] (One)`  
+`--parity [None|Odd|Even|Mark|Space] (None)`  
+`--handshake [None|XOnXOff|RequestToSend|RequestToSendXOnXOff] (RequestToSend)`  
+`--logging-level [Verbose|Info|Warn|Error] (Verbose)`  
+`--log-filename [log_file_name]`  
