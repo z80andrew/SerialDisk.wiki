@@ -112,4 +112,52 @@ Options (example):
 
 The baud rate, data bits, stop bits, parity and handshake must match the settings on the Atari ST.
 
+Example usage:  
+`SerialDisk --disk-size 24 --port COM1 --baud-rate 9600 --data-bits 8 --stop-bits One --parity None --handshake None --logging-level Info --log-filename logfile.txt c:\atari`
+
 While SerialDisk is running, open the M drive on the Atari ST and you should be presented with the contents of your chosen PC directory.
+
+## Parameters / configuration
+
+SerialDisk will look for its settings in the following locations in turn. Any settings provided in a lower level will override those above it.
+
+* Default settings stored in the application  
+* Configuration file  
+* Command-line parameters  
+
+### Application settings
+Application-stored settings are used as defaults and cannot be directly modified
+
+| Parameter | Value |
+| --------- | ----- |
+| --disk-size | 24 |
+| --port | COM1 |
+| --baud-rate | 9600 |
+| --data-bits | 8 |
+| --stop-bits | One |
+| --parity | None |
+| --handshake | None |
+| --logging-level | Info |
+
+### Configuration file  
+An optional configuration file name serialdisk.config can be created in the same location as the executable. It is a JSON-formatted text file with the following format:
+
+```json
+{
+  "LocalDirectoryName": ".",
+  "DiskSizeMiB": 12,
+  "LoggingLevel": "Verbose",
+  "LogFileName": "logfile.txt",
+
+  "SerialSettings": {
+    "PortName": "COM1",
+    "BaudRate": 9600,
+    "DataBits": 8,
+    "StopBits": "One",
+    "Parity": "None",
+    "Handshake": "None"
+  }
+}
+```  
+The values given in this file will override the application defaults.  
+Command-line parameters will override the values in the configuration file.
