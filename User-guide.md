@@ -22,12 +22,12 @@ Hardware
 ### Atari ST
 Connect the PC to the Atari using the null modem cable.
 
-Copy SerialDisk.TOS onto a floppy disk using a PC.
+Copy SERDISK1.TOS from the Atari/bin folder onto a floppy disk using a PC.
 
 In GEM desktop, click on any drive icon to highlight it, then in the Options top menu select "Install Disk Drive". Choose "M" as the drive identifier. Optionally name it "SERIAL DISK" and click "Install". 
 If you save your desktop using the Options menu, you won't have to do this again next time you start your Atari ST.
 
-Run SerialDisk.TOS (SERIALDI.TOS) from the floppy disk. It will return to the desktop when it has loaded.
+Run SERDISK1.TOS from the floppy disk. It will return to the desktop when it has loaded.
 
 By default, the Atari ST will be configured to use:  
 * Baud rate: 9600bps
