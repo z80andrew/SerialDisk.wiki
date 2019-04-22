@@ -7,3 +7,8 @@ Changes are deliberately not synced while the Atari is communicating with the PC
 * Disk sizes larger than 31MiB cause errors when transferring data  
 
 I am aware of this issue and am working to resolve it asap.  
+
+* Sometimes the Atari ST mouse cursor gets stuck on the bee icon  
+
+If the Atari loses its connection with the PC for any reason, SERDISK1.TOS doesn't automatically handle the problem and will get stuck. The only solution is a reset.  
+I known my way around Z80 assembly, but will need to learn 68000 assembly to implement error-handling on the Atari side, so don't expect a fix any time soon (I know how to change the assigned drive letter but that's about it so far).
