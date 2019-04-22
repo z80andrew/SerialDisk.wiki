@@ -13,7 +13,9 @@
 ## What is .NET Core?
 .NET Core is a suite of tools that allow the same code to run on a variety of operating systems. It is similar to Mono.
 
-[.NET Core on GitHub](https://github.com/dotnet/core)
+[.NET Core on GitHub](https://github.com/dotnet/core)  
+
+[Download .NET Core 3.0](https://dotnet.microsoft.com/download/dotnet-core/3.0)  
 
 ## What operating systems does SerialDisk support?
 SerialDisk will run on all [operating systems supported by .NET Core.](https://github.com/dotnet/core/blob/master/release-notes/3.0/3.0-supported-os.md)
@@ -21,7 +23,7 @@ SerialDisk will run on all [operating systems supported by .NET Core.](https://g
 However, serial port support is not yet implemented in MacOS so SerialDisk will not work on this OS. It it likely to be implemented in the future though, so if this is important to you then [let Microsoft know.](https://github.com/dotnet/core/issues)
 
 ## I don't want to / can't install the .NET Core runtime. Can I still run SerialDisk?
-A "portable" version of SerialDisk is available which does not require the installtion of the .NET Core runtime library, but it is is **far** larger than the non-portable version.
+A "self-contained" version of SerialDisk will soon be available which does not require installation of the .NET Core runtime library.
 
 ## What is the largest disk size I can specify?
 Currently 31MiB, but this may increase in a future release.
