@@ -2,8 +2,8 @@
 
 | Feature | Priority | Progress | Notes |
 | ------- | -------- | -------- | ----- |
-| Self-contained binaries (not dependent on .NET Core runtime) | High | In progress |
-| Linux binaries | High | In progress |
+| Self-contained binaries (not dependent on .NET Core runtime installation) | High | In progress | Available for x64 Windows |
+| Linux binaries | High | In progress | |
 | MacOS binaries | Low | Blocked | .NET Core does not currently support serial ports on MacOS |
 | Reduce complexity of configuration locations | Low | Not started | Only  use configuration file and console parameters |
 | User interface | Low | Not started | Needs to be cross-platform |
