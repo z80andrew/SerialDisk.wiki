@@ -6,5 +6,5 @@
 | Linux binaries | High | In progress | |
 | MacOS binaries | Low | Blocked | .NET Core does not currently support serial ports on MacOS |
 | Reduce complexity of configuration locations | Low | Not started | Only  use configuration file and console parameters |
-| User interface | Low | Not started | Needs to be cross-platform |
+| Graphical user interface | Low | Not started | Needs to be cross-platform |
 | Support additional languages | Low | Not started | Kanskje det ville være hyggelig for appen å snakke norsk ;) |
