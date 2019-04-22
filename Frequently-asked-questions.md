@@ -23,7 +23,7 @@ SerialDisk will run on all [operating systems supported by .NET Core.](https://g
 However, serial port support is not yet implemented in MacOS so SerialDisk will not work on this OS. It it likely to be implemented in the future though, so if this is important to you then [let Microsoft know.](https://github.com/dotnet/core/issues)
 
 ## I don't want to / can't install the .NET Core runtime. Can I still run SerialDisk?
-A "self-contained" version of SerialDisk will soon be available which does not require installation of the .NET Core runtime library.
+A "self-contained" version of each SerialDisk release is also available which does not require installation of the .NET Core runtime library. The drawback is that this version is much larger and cannot take advantage of any updates to the .NET Core framework.
 
 ## What is the largest disk size I can specify?
 Currently 31MiB, but this may increase in a future release.
