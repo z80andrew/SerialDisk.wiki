@@ -11,10 +11,16 @@ Future releases
 | OS name | Architecture | Development status | Additional notes |
 | ------- | ------------ | ------------------ | ---------------- |
 | Windows | x86          | Beta testing       |                  |
-| Linux   | x86          | Planned            |                  |
 | Linux   | x64          | Beta testing       | Testing on Ubuntu 19.04     |
 | Linux   | ARM32        | Planned            | Raspberry Pi     |
 | Linux   | ARM64        | Planned            |                  |
+
+
+Unsupported  
+
+| OS name | Architecture | Development status | Additional notes |
+| ------- | ------------ | ------------------ | ---------------- |
+| Linux   | x86          | Blocked            | Not supported by .NET Core |
 | MacOS   | Any          | Blocked            | Waiting for .NET Core to support System.IO.Ports on MacOS |
 
 ## Planned features  
