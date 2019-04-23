@@ -10,10 +10,10 @@ Future releases
 
 | OS name | Architecture | Development status | Additional notes |
 | ------- | ------------ | ------------------ | ---------------- |
-| Windows | x86          | Beta testing       |                  |
-| Linux   | x64          | Beta testing       | Testing on Ubuntu 19.04     |
-| Linux   | ARM32        | Planned            | Raspberry Pi     |
-| Linux   | ARM64        | Planned            |                  |
+| Windows | x86          | Beta testing       | Testing on Windows 10 |
+| Linux   | x64          | Beta testing       | Testing on Ubuntu 19.04 |
+| Linux   | ARM32        | Planned            |                  |
+| Linux   | ARM64        | Planned            | Raspberry Pi 3 Model B+ |
 
 
 Unsupported  
