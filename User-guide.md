@@ -8,21 +8,21 @@
 ## Prerequisites
 Software
 * SerialDisk PC binaries
-* SerialDisk.TOS Atari ST binary
+* SERDISK1.TOS Atari ST binary (included with SerialDisk binaries)
 * [.NET Core 3.0+ runtime](https://dotnet.microsoft.com/download) (unless using the SerialDisk portable binaries)
 
 Hardware
-* An Atari ST compatible computer
-* A PC with Linux or Windows installed
+* An Atari computer running TOS with an available serial port
+* A PC running a [[supported operating system|Roadmap]]
 * A PC RS232 serial port. If using a USB-serial adapter I strongly suggest avoiding anything with a CH340 chipset
 * A null modem RS232 cable
-* A PC floppy disk drive and disk for the file transfer. This disk **must** be Double Sided Double Density (720KB when formatted in DOS) and not Double Sided High Density (1.44MiBwhen formatted in DOS).
+* A PC floppy disk drive and disk for the file transfer. This disk **must** be Double Sided Double Density (720KB when formatted in DOS) and not Double Sided High Density (1.44MiB when formatted in DOS).
 
 ## Setup
 ### Atari ST
 Connect the PC to the Atari using the null modem cable.
 
-Copy SERDISK1.TOS from the Atari/bin folder onto a floppy disk using a PC.
+Copy SERDISK1.TOS from the atari/bin folder onto a floppy disk using a PC.
 
 In GEM desktop, click on any drive icon to highlight it, then in the Options top menu select "Install Disk Drive". Choose "M" as the drive identifier. Optionally name it "SERIAL DISK" and click "Install". 
 If you save your desktop using the Options menu, you won't have to do this again next time you start your Atari ST.
@@ -39,7 +39,7 @@ By default, the Atari ST will be configured to use:
 This will be very slow, but is enough to check that everything has been set up correctly. To get more throughput and stability, additional configuration is needed on the Atari ST.
 
 ### PC
-Extract SerialDisk to a folder.  
+Extract the SerialDisk files from the compressed download to a folder.  
 
 ## Additional setup (recommended)
 ### XCONTROL serial port control panel
@@ -95,7 +95,9 @@ Atari World recommended setting for MegaSTe and Falcon (SCC.PRG):
 ## Usage
 SerialDisk must be run from a command prompt / terminal. 
 
-Run `SerialDisk --h` to view available parameters and the serial ports present on the PC.
+**Linux users**: use `./SerialDisk` instead of `SerialDisk.exe`
+
+Run `SerialDisk.exe --h` to view available parameters and the serial ports present on the PC.
 
 `SerialDisk.exe [Options] [virtual_disk_path]`
 
@@ -104,6 +106,6 @@ For more information see [[Configuration|Configuration]]
 The baud rate, data bits, stop bits, parity and handshake must match the settings on the Atari ST.
 
 Example usage:  
-`SerialDisk --disk-size 24 --port COM1 --baud-rate 9600 --data-bits 8 --stop-bits One --parity None --handshake None --logging-level Info --log-filename logfile.txt c:\atari`
+`SerialDisk.exe --disk-size 24 --port COM1 --baud-rate 9600 --data-bits 8 --stop-bits One --parity None --handshake None --logging-level Info --log-filename logfile.txt c:\atari`
 
 While SerialDisk is running, open the M drive on the Atari ST and you should be presented with the contents of your chosen PC directory.  
