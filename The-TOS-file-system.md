@@ -1,5 +1,5 @@
 ## Specifying disk size
-Two important parameters in the BPB are the number of bytes per sector (BPS) and the number of
+Two important parameters in the BIOS Parameter Block (BPB) are the number of bytes per sector (BPS) and the number of
 sectors per cluster (SPC). They are interpreted differently by TOS and DOS/FAT but together they
 define the notion of Logical Sector1.  
 
