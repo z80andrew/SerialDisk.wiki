@@ -1,10 +1,27 @@
+## Operating system support
+
+Current releases
+
+| OS name | Architecture | Development status | Additional notes |
+| ------- | ------------ | ------------------ | ---------------- |
+| Windows | x64          | Released!          | Tested on Windows 10       |
+
+Future releases
+
+| OS name | Architecture | Development status | Additional notes |
+| ------- | ------------ | ------------------ | ---------------- |
+| Windows | x86          | Beta testing       |                  |
+| Linux   | x86          | Planned            |                  |
+| Linux   | x64          | Beta testing       | Testing on Ubuntu 19.04     |
+| Linux   | ARM32        | Planned            | Raspberry Pi     |
+| Linux   | ARM64        | Planned            |                  |
+| MacOS   | Any          | Blocked            | Waiting for .NET Core to support System.IO.Ports on MacOS |
+
 ## Planned features  
 
 | Feature | Priority | Progress | Notes |
 | ------- | -------- | -------- | ----- |
-| Self-contained binaries (not dependent on .NET Core runtime installation) | High | In progress | Available for x64 Windows |
-| Linux binaries | High | In progress | |
-| MacOS binaries | Low | Blocked | .NET Core does not currently support serial ports on MacOS |
-| Reduce complexity of configuration locations | Low | Not started | Only  use configuration file and console parameters |
+| Reduce complexity of configuration locations | Medium| Not started | Only  use configuration file and console parameters |
 | Graphical user interface | Low | Not started | Needs to be cross-platform |
 | Support additional languages | Low | Not started | Kanskje det ville være hyggelig for appen å snakke norsk ;) |
+
