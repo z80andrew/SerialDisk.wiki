@@ -27,7 +27,7 @@ This partition type requires additional drivers.
 
 | Supported sector sizes | Maximum clusters | Maximum disk disk (bytes) |
 | ---------------------- | ---------------- | ----------------- |
-| 512 - 8192 bytes       | 0xFFFF (16 bit word) | 536,862,720 bytes (approx 524MiB) |
+| 512 - 8192 bytes       | 0xFFFF (16 bit word) | 536,862,720 bytes (approx 512MiB) |
 
 ## The BIOS Parameter Block
 | Offset | Length (bytes) | Value |
