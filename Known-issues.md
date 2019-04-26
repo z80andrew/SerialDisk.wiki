@@ -4,10 +4,6 @@
 
 Changes are deliberately not synced while the Atari is communicating with the PC, as this can cause conflicts. As a workaround, make another change to the folder contents while the Atari is not communicating with the PC, and then refresh the folder view on the Atari. All of the pending changes will then be applied.  
 
-* Disk sizes larger than 31MiB cause errors when transferring data  
-
-I am aware of this issue and am working to resolve it asap.  
-
 * Sometimes the Atari ST mouse cursor gets stuck on the bee icon  
 
 If the Atari loses its connection with the PC for any reason, SERDISK1.TOS doesn't automatically handle the problem and will get stuck. The only solution is a reset.  
