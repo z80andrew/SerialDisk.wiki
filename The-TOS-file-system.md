@@ -14,7 +14,7 @@ Within the header, the three bytes at offset 0x01 determine the partition type:
 ### GEM
 GEM is the default partition type and requires no additional drivers.
 
-| Supported sector sizes | Maximum clusters | Maximum disk disk (bytes) |
+| Supported sector sizes | Maximum clusters | Maximum disk size (bytes) |
 | ---------------------- | ---------------- | ----------------- |
 | 512 bytes ONLY         | 0x7FFF (15 bits) | 33,553,408 bytes (approx 32MiB) |  
 
@@ -25,7 +25,7 @@ Apparently TOS versions below 1.04 can only address 0x3FFF (14 bits) clusters, b
 ### BGM
 This partition type requires additional drivers.
 
-| Supported sector sizes | Maximum clusters | Maximum disk disk (bytes) |
+| Supported sector sizes | Maximum clusters | Maximum disk size (bytes) |
 | ---------------------- | ---------------- | ----------------- |
 | 512 - 8192 bytes       | 0xFFFF (16 bit word) | 536,862,720 bytes (approx 512MiB) |
 
