@@ -53,7 +53,7 @@ sectors per cluster (SPC). They are interpreted differently by TOS and DOS/FAT b
 define the notion of Logical Sector1.  
 
 
-On a TOS file system a Logical Sector = BPS and can range from 1024 to 81922 Bytes and the SPC is always equal to 2. On a DOS/FAT file system a Logical Sector = BPS * SPC. The BPS is always 512 bytes but the SPC can range from 2 to 128 resulting to logical sector of 1024 to 65536 Bytes. Therefore we can see that the two file systems use a
+On a TOS file system a Logical Sector = BPS and can range from 1024 to 8192 Bytes and the SPC is always equal to 2. On a DOS/FAT file system a Logical Sector = BPS * SPC. The BPS is always 512 bytes but the SPC can range from 2 to 128 resulting to logical sector of 1024 to 65536 Bytes. Therefore we can see that the two file systems use a
 different scheme to define logical sectors bigger than 512 bytes. For example a logical sector of
 8192 bytes is achieved with a BPS = 8192 and a SPC = 2 on the TOS file system. The same 8192
 bytes logical sector is achieved with a BPS = 512 and a SPC = 16 on the DOS file system.  
