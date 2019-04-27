@@ -75,14 +75,14 @@ Put DRVIN.PRG into the AUTO folder followed by the MFP.PRG (use SCC.PRG with Meg
 
 DRVIN.PRG has two user options. FASTINT should be "on", EXOPEN "off".
 
-"Drag and drop" the MFP.PRG (or SCC.PRG) onto SETTER.PRG to configure the driver:
+"Drag and drop" the MFP.PRG (or SCC.PRG) onto SETTER.PRG to configure the driver. If that doesn't work, copy MFP.PRG/SCC.PRG to the same directory as SETTER.PRG, then run SETTER.PRG and enter the name of the file you copied when prompted.
 
 Atari World recommended setting for a standard ST (MFP.PRG):  
 
 | Option | Value         |
 |--------|---------------|
 | RSVE   | N             |
-| HISP   | N             |
+| HISP   | N (This option may be skipped automatically) | 
 | REPL   | U (six times) |
 | DTR    | Y             |
 | RBL    | 16384         |
@@ -103,6 +103,8 @@ Atari World recommended setting for MegaSTe and Falcon (SCC.PRG):
 | TBLM2  | 8192  |
 | RBLS2  | 16    |
 | TBLS2  | 16    |
+
+Now HS-MODEM is configured. Copy DRVIN.PRG to the AUTO folder on your boot disk, then MFP.PRG/SCC.PRG to the AUTO folder. **The order in which the files are copied is very important!** Restart your Atari and the new drivers will be loaded.
 
 ## Usage
 SerialDisk must be run from a command prompt / terminal. 
