@@ -42,15 +42,27 @@ This will be very slow, but is enough to check that everything has been set up c
 Extract the SerialDisk files from the compressed download to a folder.  
 
 ## Additional setup (recommended)
+### Run SerialDisk automatically when the Atari boots
+It is not possible to run .TOS files automatically by placing them in the AUTO folder. To run SerialDisk when the Atari boots, do the following:  
+
+1. Select (highlight) SERDISK1.TOS, then in the GEM menu select Options -> Install Application
+2. Ensure the Application Type is set to TOS
+3. Click install  
+
+SERDISK1.TOS will now automatically run after anything in the AUTO folder.  
+
 ### XCONTROL serial port control panel
-XCONTROL provides a simple way to change the configuration of the serial port on the Atari ST. Baud rate can be set as high as 19200bps on an ST or STe.
+XCONTROL provides a simple way to change the configuration of the serial port on the Atari ST. **The baud rate can be set as high as 19200bps (2KBps) on an ST or STe.**
 
 Copy **XCONTROL.ACC** (for USA) or **XCONT_UK.ACC** (for UK) and **MODEM.CPX** to the root directory of the floppy disk and restart the Atari ST.  
 
 In the GEM Desk menu there will now be a Control Panel option. This control panel has a Modem Setup option where you can configure the serial port.
 
 ### Serial port driver HS-MODEM
-From [http://members.optusnet.com.au/toxicoh/software.htm#modem]()
+
+Installing this driver fixes some bugs in the inbuilt serial drivers on the Atari, and makes the connection more reliable and error-free.  
+
+From [http://members.optusnet.com.au/toxicoh/software.htm#modem]():
 
 The original Atari ST came out in 1985 with an MFP chip, when even 14400bps modems were a dream. Naturally the modem routines in TOS were optimised for slower modems of the day.
 Later models like the MegaSTe, TT, and Falcon had an SCC chip capable of up to 153600bps using the Modem 2 port.
