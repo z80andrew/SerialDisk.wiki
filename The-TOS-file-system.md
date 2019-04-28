@@ -29,7 +29,7 @@ This partition type requires additional drivers.
 | ---------------------- | ---------------- | ----------------- |
 | 512 - 8192 bytes       | 0xFFFF (16 bit word)* | 536,862,720 bytes (approx 512MiB) |
 
-* The maximum size of a BGM partition for TOS versions < 1.04 is said to be 256MiB, and for 1.04+ is apparently 512MiB. This doesn't agree with the commonly stated maximum cluster index of 0xFFFF which would result in 1TiB.  
+*The maximum size of a BGM partition for TOS versions < 1.04 is said to be 256MiB, and for 1.04+ is apparently 512MiB. This doesn't agree with the commonly stated maximum cluster index of 0xFFFF which would result in 1TiB.  
 I believe that the maximum address space remains unchanged regardless of partition type, so only the sector sizes are variable. I will confirm this once I am able to set up a BGM partition.  
 
 ## The BIOS Parameter Block
