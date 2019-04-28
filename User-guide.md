@@ -107,19 +107,38 @@ Atari World recommended setting for MegaSTe and Falcon (SCC.PRG):
 Now HS-MODEM is configured. Copy DRVIN.PRG to the AUTO folder on your boot disk, then MFP.PRG/SCC.PRG to the AUTO folder. **The order in which the files are copied is very important!** Restart your Atari and the new drivers will be loaded.
 
 ## Usage
-SerialDisk must be run from a command prompt / terminal. 
 
-**Linux users**: use `./SerialDisk` instead of `SerialDisk.exe`
+SerialDisk must be run from a command prompt / terminal.  
 
-Run `SerialDisk.exe --h` to view available parameters and the serial ports present on the PC.
+### Windows
 
-`SerialDisk.exe [Options] [virtual_disk_path]`
+Run `SerialDisk.exe --help` to view available parameters and serial ports.
+
+Usage: `SerialDisk.exe [Options] [virtual_disk_path]`  
+
+Example usage:  
+`SerialDisk.exe --port COM1 c:\atari`
+
+### Linux x64 / Linux ARM
+
+Grant SerialDisk execute permission with `sudo chmod a+x ./SerialDisk`  
+
+Run `./SerialDisk --help` to view available parameters and serial ports.
+
+Grant read/write access to your serial port (your device name may differ) with `sudo chmod a+rw /dev/ttyUSB0`  
+
+Ensure the current user has read/write permissions for the target folder.
+
+Usage: `./SerialDisk [Options] [virtual_disk_path]`  
+
+Example usage:  
+`./SerialDisk --port /dev/ttyUSB0 /ubuntu/home/atari`
+
+***
+
 
 For more information see [[Configuration|Configuration]]
 
 The baud rate, data bits, stop bits, parity and handshake must match the settings on the Atari ST.
-
-Example usage:  
-`SerialDisk.exe --disk-size 24 --port COM1 --baud-rate 9600 --data-bits 8 --stop-bits One --parity None --handshake None --logging-level Info --log-filename logfile.txt c:\atari`
 
 While SerialDisk is running, open the M drive on the Atari ST and you should be presented with the contents of your chosen PC directory.  
