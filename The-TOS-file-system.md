@@ -4,7 +4,7 @@ This is not an exhaustive list, but is provided to demonstrate why 32MiB is the 
 
 The partition type is set in the disk boot sector in the partition header.
 
-Partition header 0 a 12 byte structure located at offset 0x01C6.
+Partition header 0 is a 12 byte structure located at offset 0x01C6.
 
 Within the header, the three bytes at offset 0x01 determine the partition type:
 'GEM' Regular Partition
@@ -20,7 +20,7 @@ GEM is the default partition type and requires no additional drivers.
 
 I have tested GEM partitions with 0xFFFF clusters and have confirmed they do not work.
 
-Apparently TOS versions below 1.04 can only address 0x3FFF (14 bits) clusters, but I have not been able to confirm this.
+Apparently TOS versions below 1.04 can only address 0x3FFF (14 bits) clusters, but I have not been able to test this.
 
 ### BGM
 This partition type requires additional drivers.
