@@ -9,11 +9,11 @@
 Software
 * SerialDisk PC binaries
 * SERDISK1.TOS Atari ST binary (included with SerialDisk binaries)
-* [.NET Core 3.0+ runtime](https://dotnet.microsoft.com/download) (unless using the SerialDisk portable binaries)
+* [.NET Core 3.0+ runtime](https://dotnet.microsoft.com/download) (optional but recommended)
 
 Hardware
 * An Atari computer running TOS with an available serial port
-* A PC running a [[supported operating system|Roadmap]]
+* A PC running a [[supported operating system|Roadmap#operating-system-support]]
 * A PC RS232 serial port. If using a USB-serial adapter I strongly suggest avoiding anything with a CH340 chipset
 * A null modem RS232 cable
 * A PC floppy disk drive and disk for the file transfer. This disk **must** be Double Sided Double Density (720KB when formatted in DOS) and not Double Sided High Density (1.44MiB when formatted in DOS).
@@ -114,7 +114,8 @@ SerialDisk must be run from a command prompt / terminal.
 
 Run `SerialDisk.exe --help` to view available parameters and serial ports.
 
-Usage: `SerialDisk.exe [Options] [virtual_disk_path]`  
+Usage:  
+`SerialDisk.exe [Options] [virtual_disk_path]`  
 
 Example usage:  
 `SerialDisk.exe --port COM1 c:\atari`
@@ -129,7 +130,8 @@ Grant read/write access to your serial port (your device name may differ) with `
 
 Ensure the current user has read/write permissions for the target folder.
 
-Usage: `./SerialDisk [Options] [virtual_disk_path]`  
+Usage:  
+`./SerialDisk [Options] [virtual_disk_path]`  
 
 Example usage:  
 `./SerialDisk --port /dev/ttyUSB0 /ubuntu/home/atari`
