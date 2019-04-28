@@ -11,7 +11,9 @@ Application-stored settings are used as defaults and cannot be directly modified
 
 | Parameter | Value |
 | --------- | ----- |
-| --disk-size | 24 |
+| --disk-size | 32 |
+| --partition-type | GEM |
+| --root-directory-sectors | 8 |
 | --port | COM1 |
 | --baud-rate | 9600 |
 | --data-bits | 8 |
@@ -26,9 +28,7 @@ An optional configuration file name serialdisk.config can be created in the same
 ```json
 {
   "LocalDirectoryName": ".",
-  "DiskSizeMiB": 12,
-  "LoggingLevel": "Verbose",
-  "LogFileName": "logfile.txt",
+  "LoggingLevel": "Info",
 
   "SerialSettings": {
     "PortName": "COM1",
@@ -37,6 +37,12 @@ An optional configuration file name serialdisk.config can be created in the same
     "StopBits": "One",
     "Parity": "None",
     "Handshake": "None"
+  },
+
+  "DiskSettings": {
+    "DiskSizeMiB": 32,
+    "DiskPartitionType": "GEM",
+    "RootDirectorySectors": 8
   }
 }
 ```  
@@ -47,13 +53,15 @@ Command-line parameters will override the values in the configuration file.
 
 These values have the highest precedence and will override any other specified configuration options.  
 
-`SerialDisk parameters (example):`  
-`--disk-size <disk_size_in_MiB> (31)`  
+`Options (default):`  
+`--disk-size <disk_size_in_MiB> (32)`  
+`--partition-type [GEM|BGM] (GEM)`  
+`--root-directory-sectors <sectors> (8)`  
 `--port [port_name] (COM1)`  
 `--baud-rate <baud_rate> (9600)`  
 `--data-bits <data_bits> (8)`  
 `--stop-bits [None|One|Two|OnePointFive] (One)`  
 `--parity [None|Odd|Even|Mark|Space] (None)`  
-`--handshake [None|XOnXOff|RequestToSend|RequestToSendXOnXOff] (RequestToSend)`  
-`--logging-level [Verbose|Info|Warn|Error] (Verbose)`  
+`--handshake [None|XOnXOff|RequestToSend|RequestToSendXOnXOff] (None)`  
+`--logging-level [Verbose|Info|Warn|Error] (Info)`  
 `--log-filename [log_file_name]`  
