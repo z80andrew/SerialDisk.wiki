@@ -51,6 +51,8 @@ Bit 1: 0 (two FATs), 1 (one FAT)
 
 ## Specifying disk size
 
+**Note: This section was copied for reference and does not necessarily agree with my notes.**  
+
 Two important parameters in the BIOS Parameter Block (BPB) are the number of bytes per sector (BPS) and the number of
 sectors per cluster (SPC). They are interpreted differently by TOS and DOS/FAT but together they
 define the notion of Logical Sector1.  
@@ -81,7 +83,7 @@ Cluster values are slightly different to DOS FAT16.
 
 ***
 References  
-http://www.yardley.cc/atari/compendium/atari-compendium-chapter-4-XBIOS.htm
-http://toshyp.atari.org/en/00300b.html#BPB
+http://www.yardley.cc/atari/compendium/atari-compendium-chapter-4-XBIOS.htm  
+http://toshyp.atari.org/en/00300b.html#BPB  
 http://joo.kie.sk/wp-content/uploads/2013/05/Atari_HD_File_Sytem_Reference_Guide.pdf  
 https://archive.org/details/Atari_GEMDOS_Reference_Manual_Apr_4_1986  
