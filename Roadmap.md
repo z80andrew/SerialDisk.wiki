@@ -14,7 +14,7 @@ Future releases
 | OS name | Architecture | Development status | Additional notes |
 | ------- | ------------ | ------------------ | ---------------- |
 | Windows | x86          | Beta testing       | Testing on Windows 10 |
-| Windows | ARM32        | Planned            | Raspberry Pi 3 Model B+ / Windows 10 IoT x64|
+| Windows | ARM          | Planned            | Raspberry Pi 3 Model B+ / Windows 10 IoT x64|
 
 
 Unsupported  
