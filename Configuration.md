@@ -23,7 +23,7 @@ Application-stored settings are used as defaults and cannot be directly modified
 | --logging-level | Info |
 
 ### Configuration file  
-An optional configuration file name serialdisk.config can be created in the same location as the executable. It is a JSON-formatted text file with the following structure:
+An optional configuration file `serialdisk.config` can be created in the same location as the executable. It is a JSON-formatted text file with the following structure:
 
 ```json
 {
