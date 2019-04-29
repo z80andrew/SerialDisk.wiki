@@ -1,3 +1,7 @@
+This is a collection of my observations about the TOS disk system while developing SerialDisk. There's a lot of unclear information out on the web, so this is my personal reference based on actual testing.
+
+Having said that, the AHDI 3.00 Release Notes (April 18 1990) document by Atari Corporation is technically very (if not completely) accurate, and I recommend it as a reference when working with disks in TOS.
+
 ## Partition types
 
 This is not an exhaustive list, but is provided to demonstrate why 32MiB is the maximum virtual disk size without using additional drivers.
@@ -10,6 +14,8 @@ Within the header, the three bytes at offset 0x01 determine the partition type:
 'GEM' Regular Partition
 'BGM' Big Partition
 'XGM' Extended Partition
+
+The number of sectors per cluster is always 2.  
 
 ### GEM
 GEM is the default partition type and requires no additional drivers.
@@ -42,26 +48,6 @@ GEM is the default partition type and requires no additional drivers.
 Flags:  
 Bit 0: 0 (12-Bit-FAT), 1 16-Bit-FAT  
 Bit 1: 0 (two FATs), 1 (one FAT)  
-
-## Specifying disk size
-
-**Note: This section was copied for reference and does not necessarily agree with my notes.**  
-
-Two important parameters in the BIOS Parameter Block (BPB) are the number of bytes per sector (BPS) and the number of
-sectors per cluster (SPC). They are interpreted differently by TOS and DOS/FAT but together they
-define the notion of Logical Sector1.  
-
-
-On a TOS file system a Logical Sector = BPS and can range from 1024 to 8192 Bytes and the SPC is always equal to 2. On a DOS/FAT file system a Logical Sector = BPS * SPC. The BPS is always 512 bytes but the SPC can range from 2 to 128 resulting to logical sector of 1024 to 65536 Bytes. Therefore we can see that the two file systems use a
-different scheme to define logical sectors bigger than 512 bytes. For example a logical sector of
-8192 bytes is achieved with a BPS = 8192 and a SPC = 2 on the TOS file system. The same 8192
-bytes logical sector is achieved with a BPS = 512 and a SPC = 16 on the DOS file system.  
-
-
-Another important parameter in the BPB is the total number of sectors. On a TOS file system this
-number is stored as a 16-bit quantity (NSECTS parameter). This results in a maximum size of
-512MB (2^16 * 8192 bytes) for a TOS partition.
-On DOS/FAT file system the number of sectors can be stored as a 32-bit quantity (HSECTS parameter) allowing definition of partitions up to 2TB.
 
 ## Cluster values
 Cluster values are slightly different to DOS FAT16.  
