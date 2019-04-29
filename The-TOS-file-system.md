@@ -23,8 +23,8 @@ GEM is the default partition type and requires no additional drivers.
 
 | TOS version | Supported sector sizes | Maximum clusters | Maximum disk size (bytes) |
 | ----------- | ---------------------- | ---------------- | ----------------- |
-| < 1.04      | 512 - 8192 bytes       | 0x3FFF (14 bits) | 268,419,072 bytes (255MiB) |  
-| 1.04+       | 512 - 8192 bytes       | 0x7FFF (15 bits) | 536,854,528 bytes (511MiB) |  
+| < 1.04      | 512 - 8192 bytes       | 0x3FFF (14 bits) | 268,419,072 bytes (approx 256MiB) |  
+| 1.04+       | 512 - 8192 bytes       | 0x7FFF (15 bits) | 536,854,528 bytes (approx 512MiB) |  
 
 ## The BIOS Parameter Block
 | Offset | Length (bytes) | Value |
