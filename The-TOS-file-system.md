@@ -14,23 +14,17 @@ Within the header, the three bytes at offset 0x01 determine the partition type:
 ### GEM
 GEM is the default partition type and requires no additional drivers.
 
-| Supported sector sizes | Maximum clusters | Maximum disk size (bytes) |
-| ---------------------- | ---------------- | ----------------- |
-| 512 bytes ONLY         | 0x7FFF (15 bits) | 33,553,408 bytes (approx 32MiB) |  
-
-I have tested GEM partitions with 0xFFFF clusters and have confirmed they do not work.
-
-Apparently TOS versions below 1.04 can only address 0x3FFF (14 bits) clusters, but I have not been able to test this.
+| TOS version | Supported sector sizes | Maximum clusters | Maximum disk size (bytes) |
+| ----------- | ---------------------- | ---------------- | ----------------- |
+| < 1.04      | 512 bytes ONLY         | 0x3FFF (14 bits) | 16,776,192 bytes (approx 16MiB) |  
+| 1.04+       | 512 bytes ONLY         | 0x7FFF (15 bits) | 33,553,408 bytes (approx 32MiB) |  
 
 ### BGM
-This partition type requires additional drivers.
 
-| Supported sector sizes | Maximum clusters | Maximum disk size (bytes) |
-| ---------------------- | ---------------- | ----------------- |
-| 512 - 8192 bytes       | 0xFFFF (16 bit word)* | 536,862,720 bytes (approx 512MiB) |
-
-*The maximum size of a BGM partition for TOS versions < 1.04 is said to be 256MiB, and for 1.04+ is apparently 512MiB. This doesn't agree with the commonly stated maximum cluster index of 0xFFFF which would result in 1TiB.  
-I believe that the maximum address space remains unchanged regardless of partition type, so only the sector sizes are variable. I will confirm this once I am able to set up a BGM partition.  
+| TOS version | Supported sector sizes | Maximum clusters | Maximum disk size (bytes) |
+| ----------- | ---------------------- | ---------------- | ----------------- |
+| < 1.04      | 512 - 8192 bytes       | 0x3FFF (14 bits) | 268,419,072 bytes (255MiB) |  
+| 1.04+       | 512 - 8192 bytes       | 0x7FFF (15 bits) | 536,854,528 bytes (511MiB) |  
 
 ## The BIOS Parameter Block
 | Offset | Length (bytes) | Value |
@@ -87,3 +81,4 @@ http://www.yardley.cc/atari/compendium/atari-compendium-chapter-4-XBIOS.htm
 http://toshyp.atari.org/en/00300b.html#BPB  
 http://joo.kie.sk/wp-content/uploads/2013/05/Atari_HD_File_Sytem_Reference_Guide.pdf  
 https://archive.org/details/Atari_GEMDOS_Reference_Manual_Apr_4_1986  
+AHDI 3.00 Release Notes (April 18 1990) - Atari Corporation  
