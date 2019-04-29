@@ -30,7 +30,7 @@ Note that serial port support is not yet implemented in .NET Core for MacOS, so 
 Yes! A "self-contained" version of each SerialDisk release is also available which does not require installation of the .NET Core runtime library. The drawback is that this version is much larger and cannot take advantage of any updates to the .NET Core framework.
 
 ## What is the largest disk size I can specify?
-32MiB, due to the limits of TOS [[GEM partitions|The-TOS-file-system#gem]]. I need to find a suitable disk driver to enable SerialDisk to work with larger disks.
+32MiB, due to the limits of TOS [[GEM partitions|The-TOS-file-system#gem]]. I hope to increase this to 512MiB in a future release.
 
 ## Which Atari computers does SerialDisk work with?
 SerialDisk should work with any Atari computer with a serial port running TOS. I have tested it with a UK Atari STe running TOS 1.06. 
