@@ -71,7 +71,7 @@ Shareware replacement modem routine SERFX20 works to speed up downloads on origi
 
 The newer HS-MODEM package allows a regular ST to get up to 19200bps connections, but is tricky to set up (it's in German). You'll need a hardware upgrade to get better modem speeds.
 
-Put DRVIN.PRG into the AUTO folder followed by the MFP.PRG (use SCC.PRG with MegaSTe, TT, or Falcon).
+Put DRVIN.PRG into the AUTO folder on your disk, followed by the MFP.PRG (use SCC.PRG with MegaSTe, TT, or Falcon). **The order in which the files are copied is very important!**  
 
 DRVIN.PRG has two user options. FASTINT should be "on", EXOPEN "off".
 
@@ -104,7 +104,7 @@ Atari World recommended setting for MegaSTe and Falcon (SCC.PRG):
 | RBLS2  | 16    |
 | TBLS2  | 16    |
 
-Now HS-MODEM is configured. Copy DRVIN.PRG to the AUTO folder on your boot disk, then MFP.PRG/SCC.PRG to the AUTO folder. **The order in which the files are copied is very important!** Restart your Atari and the new drivers will be loaded.
+Now HS-MODEM is configured. Restart your Atari and the new drivers will be loaded.  
 
 ## Usage
 
