@@ -13,7 +13,7 @@ Future releases
 
 | OS name | Architecture | Development status | Additional notes |
 | ------- | ------------ | ------------------ | ---------------- |
-| Windows | x86          | Beta testing       | Testing on Windows 10 |
+| Windows | x86          | Done, not released       | I'm not releasing this for the time being to keep the number of release binaries manageable. If you need a Windows x86 build, [let me know](mailto:z80andrew@outlook.com) and I'll make it available. |
 | Windows | ARM          | Planned            | Raspberry Pi 3 Model B+ / Windows 10 IoT x64|
 
 
@@ -22,7 +22,7 @@ Unsupported
 | OS name | Architecture | Development status | Additional notes |
 | ------- | ------------ | ------------------ | ---------------- |
 | Linux   | x86          | Blocked            | Not supported by .NET Core |
-| MacOS   | Any          | Blocked            | Waiting for .NET Core to support System.IO.Ports on MacOS |
+| MacOS   | Any          | Blocked            | Waiting for .NET Core to support [System.IO.Ports on MacOS](https://github.com/dotnet/corefx/pull/33963) |
 
 ## Planned features  
 
