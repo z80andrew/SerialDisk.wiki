@@ -53,7 +53,7 @@ SERDISK1.TOS will now automatically run after anything in the AUTO folder.
 
 ### XCONTROL serial port control panel
 
-[Download XCONTROL131.zip](https://1drv.ms/f/s!AjkQYqoUSiXqZ3acK6SzT82xDLc).  
+[Download XCONTROL131.zip](https://1drv.ms/u/s!AjkQYqoUSiXqbCGbupnrftBbvAM).  
 
 XCONTROL provides a simple way to change the configuration of the serial port on the Atari ST. **The baud rate can be set as high as 19200bps (2KBps) on an ST or STe.**
 
@@ -63,7 +63,7 @@ In the GEM Desk menu there will now be a Control Panel option. This control pane
 
 ### Serial port driver HS-MODEM
 
-[Download hsmoda07.zip](https://1drv.ms/f/s!AjkQYqoUSiXqZ3acK6SzT82xDLc).  
+[Download hsmoda07.zip](https://1drv.ms/u/s!AjkQYqoUSiXqa4SqPpjiXipdeoA).  
 
 Installing this driver fixes some bugs in the inbuilt serial drivers on the Atari, and makes the connection more reliable and error-free.  
 
