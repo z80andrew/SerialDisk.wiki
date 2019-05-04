@@ -52,6 +52,9 @@ It is not possible to run .TOS files automatically by placing them in the AUTO f
 SERDISK1.TOS will now automatically run after anything in the AUTO folder.  
 
 ### XCONTROL serial port control panel
+
+[Download XCONTROL131.zip](https://1drv.ms/f/s!AjkQYqoUSiXqZ3acK6SzT82xDLc).  
+
 XCONTROL provides a simple way to change the configuration of the serial port on the Atari ST. **The baud rate can be set as high as 19200bps (2KBps) on an ST or STe.**
 
 Copy **XCONTROL.ACC** (for USA) or **XCONT_UK.ACC** (for UK) and **MODEM.CPX** to the root directory of the floppy disk and restart the Atari ST.  
@@ -60,33 +63,26 @@ In the GEM Desk menu there will now be a Control Panel option. This control pane
 
 ### Serial port driver HS-MODEM
 
+[Download hsmoda07.zip](https://1drv.ms/f/s!AjkQYqoUSiXqZ3acK6SzT82xDLc).  
+
 Installing this driver fixes some bugs in the inbuilt serial drivers on the Atari, and makes the connection more reliable and error-free.  
 
-From [http://members.optusnet.com.au/toxicoh/software.htm#modem]():
-
-The original Atari ST came out in 1985 with an MFP chip, when even 14400bps modems were a dream. Naturally the modem routines in TOS were optimised for slower modems of the day.
-Later models like the MegaSTe, TT, and Falcon had an SCC chip capable of up to 153600bps using the Modem 2 port.
-
-Shareware replacement modem routine SERFX20 works to speed up downloads on original Atari ST, but is old.
-
-The newer HS-MODEM package allows a regular ST to get up to 19200bps connections, but is tricky to set up (it's in German). You'll need a hardware upgrade to get better modem speeds.
-
-Put DRVIN.PRG into the AUTO folder on your disk, followed by the MFP.PRG (use SCC.PRG with MegaSTe, TT, or Falcon). **The order in which the files are copied is very important!**  
+Put DRVIN.PRG into the AUTO folder on your disk, followed by MFP.PRG (use SCC.PRG with MegaSTe, TT, or Falcon), then SETTER.TTP. **The order in which the files are copied is very important!**  
 
 DRVIN.PRG has two user options. FASTINT should be "on", EXOPEN "off".
 
-"Drag and drop" the MFP.PRG (or SCC.PRG) onto SETTER.PRG to configure the driver. If that doesn't work, copy MFP.PRG/SCC.PRG to the same directory as SETTER.PRG, then run SETTER.PRG and enter the name of the file you copied when prompted.
+Drag and drop MFP.PRG (or SCC.PRG) onto SETTER.TTP to configure the driver. If that doesn't work, run SETTER.TTP and enter MFP.PRG or SCC.PRG when prompted.
 
-Atari World recommended setting for a standard ST (MFP.PRG):  
+My recommended settings for a standard ST (MFP.PRG):  
 
-| Option | Value         |
-|--------|---------------|
-| RSVE   | N             |
-| HISP   | N (This option may be skipped automatically) | 
-| REPL   | U (six times) |
-| DTR    | Y             |
-| RBL    | 16384         |
-| TBL    | 8192          |
+| Option | Description | Value         |
+|--------|-------------| ------------- |
+| RSVE   | Only for users of RSVE hardware. | N             |
+| HISP   | Enables high speed RSVE baud rates. Skipped if RSVE is N. | N | 
+| REPL   | Sets RSVE baud rates. U = ungültig (not applicable). | U (six times) |
+| DTR    | Enable Data Terminal Ready signal | Y             |
+| RBL    | Receive buffer length. Higher values may cause screen corruption. | 1024 |
+| TBL    | Transmit buffer length. | 8192          |
 
 Atari World recommended setting for MegaSTe and Falcon (SCC.PRG):  
 
