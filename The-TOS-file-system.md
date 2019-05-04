@@ -10,10 +10,10 @@ The partition type is set in the disk boot sector in the partition header.
 
 Partition header 0 is a 12 byte structure located at offset 0x01C6.
 
-Within the header, the three bytes at offset 0x01 determine the partition type:
-'GEM' Regular Partition
-'BGM' Big Partition
-'XGM' Extended Partition
+Within the header, the three bytes at offset 0x01 determine the partition type:  
+'GEM' Regular Partition  
+'BGM' Big Partition  
+'XGM' Extended Partition  
 
 The number of sectors per cluster is always 2.  
 
