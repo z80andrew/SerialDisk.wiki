@@ -38,7 +38,7 @@ SerialDisk should work with any Atari computer with a serial port running TOS. I
 ## How do I increase the connection speed?  
 Install the [[serial port control panel|User-guide#xcontrol-serial-port-control-panel]] and [[HS-MODEM driver|User-guide#serial-port-driver-hs-modem]] as detailed in the user guide.
 
-**An unmodified Atari ST/STe has a maximum transfer speed of 1900bps (2KBps).**
+**An unmodified Atari ST/STe has a maximum transfer speed of 19200bps (2KBps).**
 
 There is a [hardware modification](https://1drv.ms/u/s!AjkQYqoUSiXqcUrKnAsQ8x0Q8RU) which can increase the maximum possible serial speed on an Atari ST.  
 
