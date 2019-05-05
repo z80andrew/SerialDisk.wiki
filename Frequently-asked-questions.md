@@ -36,16 +36,19 @@ Yes! A "self-contained" version of each SerialDisk release is also available whi
 SerialDisk should work with any Atari computer with a serial port running TOS. I have tested it with a UK Atari STe running TOS 1.06. 
 
 ## How do I increase the connection speed?  
-Install the [[serial port control panel|User-guide#xcontrol-serial-port-control-panel]] and [[HD-MODEM driver|User-guide#serial-port-driver-hs-modem]] as detailed in the user guide.
+Install the [[serial port control panel|User-guide#xcontrol-serial-port-control-panel]] and [[HS-MODEM driver|User-guide#serial-port-driver-hs-modem]] as detailed in the user guide.
 
 **An unmodified Atari ST/STe has a maximum transfer speed of 1900bps (2KBps).**
 
+There is a [hardware modification](https://1drv.ms/u/s!AjkQYqoUSiXqcUrKnAsQ8x0Q8RU) which can increase the maximum possible serial speed on an Atari ST.  
+
 ## What can I do if the serial connection is unreliable?
 You can try the following:
-* Install the [[HD-MODEM driver|User-guide#serial-port-driver-hs-modem]] as detailed in the user guide.
+* Install the [[HS-MODEM driver|User-guide#serial-port-driver-hs-modem]] as detailed in the user guide.
 * Reduce the baud rate
-* Use RequestToSend handshaking, also known as hardware or RTS/CTS (if your cable supports it)
+* If HS-MODEM is installed, use RequestToSend handshaking, also known as hardware or RTS/CTS (if your cable supports it).
 * Use a different serial port / USB-serial adapter
+* Try not to move the mouse. This can apparently interfere at higher serial speeds.  
 
 Known USB-serial adapter chipset compatibility:
 
