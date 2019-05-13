@@ -22,7 +22,7 @@ Hardware
 ### Atari ST
 Connect the PC to the Atari using the null modem cable.
 
-Copy SERDISK1.TOS from the atari/bin folder onto a floppy disk using a PC.
+[[Prepare a double density (720KiB) disk on a PC|Floppy-disk-guide]], then copy SERDISK1.TOS to it from the atari/bin folder.
 
 In GEM desktop, click on any drive icon to highlight it, then in the Options top menu select "Install Disk Drive". Choose "M" as the drive identifier. Optionally name it "SERIAL DISK" and click "Install". 
 If you save your desktop using the Options menu, you won't have to do this again next time you start your Atari ST.
