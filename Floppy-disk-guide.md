@@ -1,3 +1,4 @@
-## Formatting a floppy disk in Windows
+## Formatting a 720KiB floppy disk in Windows
 
-## Atari ST floppy disk image
+From a command prompt:  
+`FORMAT A: /T:80 /N:9`  
