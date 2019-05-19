@@ -28,7 +28,8 @@ Unsupported
 
 | Feature | Priority | Progress | Notes |
 | ------- | -------- | -------- | ----- |
-| Increase maximum virtual disk size beyond 32MiB | High | In progress | Need a way to modify the partition type in the disk boot sector |  
+| Increase maximum virtual disk size beyond 32MiB | High | In progress | Investigating... |  
+| Handle serial timeouts | Medium | In progress | Investigating... |  
 | Graphical user interface | Low | Not started | Needs to be cross-platform |  
 | Support additional languages | Low | Not started | Kanskje det ville være hyggelig for appen å snakke norsk ;) |  
 
