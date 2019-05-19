@@ -1,6 +1,6 @@
 ## Known issues  
 
-These are issues which are not currently scheduled to be fixed. Please see the [issue tracker](https://github.com/z80andrew/SerialDisk/issues) for a list of current issues.
+Please see the [issue tracker](https://github.com/z80andrew/SerialDisk/issues) for a list of current issues.
 
 * If changes are made to the PC folder contents during serial communication, these changes are not reflected on the Atari  
 
