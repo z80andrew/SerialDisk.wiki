@@ -14,7 +14,6 @@ Future releases
 | OS name | Architecture | Development status | Additional notes |
 | ------- | ------------ | ------------------ | ---------------- |
 | Windows | x86          | Done, not released       | I'm not releasing this for the time being to keep the number of release binaries manageable. If you need a Windows x86 build, [let me know](mailto:z80andrew@outlook.com) and I'll make it available. |
-| Windows | ARM          | Planned            | Raspberry Pi 3 Model B+ / Windows 10 IoT x64|
 
 
 Unsupported  
