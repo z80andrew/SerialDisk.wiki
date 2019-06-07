@@ -25,6 +25,9 @@ GEM is the default partition type and requires no additional drivers.
 | < 1.04      | 512 bytes ONLY         | 0x3FFF (14 bits) | 16,776,192 bytes (approx 16MiB) |  
 | 1.04+       | 512 bytes ONLY         | 0x7FFF (15 bits) | 33,553,408 bytes (approx 32MiB) |  
 
+#### Why 15 bits?  
+Because for some reason, Atari decided to use a signed 16-bit integer for the number of clusters. If they had used an unsigned integer, 65,535 clusters would have been possible.  
+
 ### BGM
 
 | TOS version | Supported sector sizes | Maximum clusters | Maximum disk size (bytes) |
