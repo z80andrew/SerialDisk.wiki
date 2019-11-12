@@ -9,7 +9,7 @@
 Software
 * SerialDisk PC binaries
 * SERDISK1.TOS Atari ST binary (included with SerialDisk binaries)
-* [.NET Core 3.0+ runtime installer](https://dotnet.microsoft.com/download/dotnet-core/3.0) (optional but recommended)
+* [.NET Core 3.0+ runtime installer](https://dotnet.microsoft.com/download/dotnet-core/3.0/runtime) (optional but recommended)
 
 Hardware
 * An Atari computer running TOS with an available serial port
