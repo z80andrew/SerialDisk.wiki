@@ -8,19 +8,24 @@ If no configuration file is present, the virtual disk will be mounted as drive M
 
 ## PC Configuration
 
-SerialDisk will look for its settings in the following locations in turn. Any settings provided in a lower level will override those above it.
+SerialDisk will look for its settings in the following locations in turn. 
+
+* Application default settings
+* Configuration file
+* Command-line parameters
+
+Any settings provided in a lower level will override those above it.
 
 * Default settings stored in the application  
 * Configuration file  
 * Command-line parameters  
 
-### Application settings
+### Application default settings
 Application-stored settings are used as defaults and cannot be directly modified
 
 | Parameter | Value |
 | --------- | ----- |
 | --disk-size | 32 |
-| --partition-type | GEM |
 | --root-directory-sectors | 8 |
 | --port | COM1 |
 | --baud-rate | 9600 |
@@ -49,7 +54,6 @@ An optional configuration file `serialdisk.config` can be created in the same lo
 
   "DiskSettings": {
     "DiskSizeMiB": 32,
-    "DiskPartitionType": "GEM",
     "RootDirectorySectors": 8
   }
 }
@@ -63,7 +67,6 @@ These values have the highest precedence and will override any other specified c
 
 `Options (default):`  
 `--disk-size <disk_size_in_MiB> (32)`  
-`--partition-type [GEM|BGM] (GEM)`  
 `--root-directory-sectors <sectors> (8)`  
 `--port [port_name] (COM1)`  
 `--baud-rate <baud_rate> (9600)`  
