@@ -1,4 +1,12 @@
-## Configuration
+## TOS Configuration
+
+SERDISK2.TOS will load configuration settings from SERDISK.CFG, if present.
+
+SERDISK.CFG contains the character of the drive identifier to use when mounting the virtual disk. Valid drive identifiers are C-P.
+
+If no configuration file is present, the virtual disk will be mounted as drive M.
+
+## PC Configuration
 
 SerialDisk will look for its settings in the following locations in turn. Any settings provided in a lower level will override those above it.
 
