@@ -16,10 +16,6 @@ SerialDisk will look for its settings in the following locations in turn.
 
 Any settings provided in a lower level will override those above it.
 
-* Default settings stored in the application  
-* Configuration file  
-* Command-line parameters  
-
 ### Application default settings
 Application-stored settings are used as defaults and cannot be directly modified
 
