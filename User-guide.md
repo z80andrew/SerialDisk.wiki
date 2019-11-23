@@ -8,7 +8,7 @@
 ## Prerequisites
 Software
 * SerialDisk PC binaries
-* SERDISK1.TOS Atari ST binary (included with SerialDisk binaries)
+* SERDISK2.TOS Atari ST binary (included with SerialDisk binaries)
 * [.NET Core 3.0+ runtime installer](https://dotnet.microsoft.com/download/dotnet-core/3.0/runtime) (optional but recommended)
 
 Hardware
@@ -22,12 +22,12 @@ Hardware
 ### Atari ST
 Connect the PC to the Atari using the null modem cable.
 
-[[Prepare a double density (720KiB) disk on a PC|Floppy-disk-guide]], then copy SERDISK1.TOS to it from the atari/bin folder.
+[[Prepare a double density (720KiB) disk on a PC|Floppy-disk-guide]], then copy SERDISK2.TOS and SERDISK.CFG to it from the Atari folder.
 
 In GEM desktop, click on any drive icon to highlight it, then in the Options top menu select "Install Disk Drive". Choose "M" as the drive identifier. Optionally name it "SERIAL DISK" and click "Install". 
 If you save your desktop using the Options menu, you won't have to do this again next time you start your Atari ST.
 
-Run SERDISK1.TOS from the floppy disk. It will return to the desktop when it has loaded.
+Run SERDISK2.TOS from the floppy disk. It will return to the desktop when it has loaded.
 
 By default, the Atari ST will be configured to use:  
 * Baud rate: 9600bps
@@ -45,11 +45,11 @@ Extract the SerialDisk files from the compressed download to a folder.
 ### Run SerialDisk automatically when the Atari boots
 It is not possible to run .TOS files automatically by placing them in the AUTO folder. To run SerialDisk when the Atari boots, do the following:  
 
-1. Select (highlight) SERDISK1.TOS, then in the GEM menu select Options -> Install Application
+1. Select (highlight) SERDISK2.TOS, then in the GEM menu select Options -> Install Application
 2. Ensure the Application Type is set to TOS
 3. Click install  
 
-SERDISK1.TOS will now automatically run after anything in the AUTO folder.  
+SERDISK2.TOS will now automatically run after anything in the AUTO folder.  
 
 ### XCONTROL serial port control panel
 
@@ -81,7 +81,7 @@ My recommended settings for a standard ST (MFP.PRG):
 | HISP   | Enables high speed RSVE baud rates. Skipped if RSVE is N. | N | 
 | REPL   | Sets RSVE baud rates. U = ungültig (not applicable). | U (six times) |
 | DTR    | Enable Data Terminal Ready signal | Y             |
-| RBL    | Receive buffer length. Higher values may cause screen corruption. | 1024 |
+| RBL    | Receive buffer length. | 1024 |
 | TBL    | Transmit buffer length. | 8192          |
 
 Atari World recommended setting for MegaSTe and Falcon (SCC.PRG):  
@@ -117,8 +117,6 @@ Example usage:
 `SerialDisk.exe --port COM1 c:\atari`
 
 ### Linux x64 / Linux ARM
-
-Grant SerialDisk execute permission with `sudo chmod a+x ./SerialDisk`  
 
 Run `./SerialDisk --help` to view available parameters and serial ports.
 
