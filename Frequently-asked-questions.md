@@ -45,10 +45,10 @@ There is a [hardware modification](https://github.com/z80andrew/SerialDisk/wiki/
 ## What can I do if the serial connection is unreliable?
 You can try the following:
 * Install the [[HS-MODEM driver|User-guide#serial-port-driver-hs-modem]] as detailed in the user guide.
-* Reduce the baud rate
+* Reduce the baud rate.
 * If HS-MODEM is installed, use RequestToSend handshaking, also known as hardware or RTS/CTS (if your cable supports it).
-* Use a different serial port / USB-serial adapter
-* Try not to move the mouse. This can apparently interfere at higher serial speeds.  
+* Use a different serial port / USB-serial adapter.
+* Try not to move the Atari's mouse during transfers. This can apparently interfere at higher serial speeds.  
 
 Known USB-serial adapter chipset compatibility:
 
