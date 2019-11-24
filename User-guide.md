@@ -7,7 +7,7 @@
 
 ## Prerequisites
 Software
-* SerialDisk PC binaries
+* [SerialDisk PC binaries](https://github.com/z80andrew/SerialDisk/releases)
 * SERDISK2.TOS Atari ST binary (included with SerialDisk binaries)
 * [.NET Core 3.0+ runtime installer](https://dotnet.microsoft.com/download/dotnet-core/3.0/runtime) (optional but recommended)
 
@@ -15,7 +15,7 @@ Hardware
 * An Atari computer running TOS with an available serial port
 * A PC running a [[supported operating system|Roadmap#operating-system-support]]
 * A PC RS232 serial port. If using a USB-serial adapter I strongly suggest avoiding anything with a CH340 chipset
-* A null modem RS232 cable
+* A null-modem RS232 cable
 * A PC floppy disk drive and disk for the file transfer. This disk **must** be Double Sided Double Density (720KB when formatted in DOS) and not Double Sided High Density (1.44MiB when formatted in DOS).
 
 ## Setup
