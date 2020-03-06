@@ -3,7 +3,7 @@
 From a command prompt:  
 `FORMAT A: /T:80 /N:9`  
 
-Not that some USB floppy drives do not support double density disks.  
+Note that some USB floppy drives do not support double density disks.  
 
 ## What is a double density floppy disk?
 
