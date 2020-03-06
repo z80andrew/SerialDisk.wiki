@@ -16,7 +16,7 @@ Hardware
 * A PC running a [[supported operating system|Roadmap#operating-system-support]]
 * A PC RS232 serial port. If using a USB-serial adapter I strongly suggest avoiding anything with a CH340 chipset
 * A null-modem RS232 cable
-* A PC floppy disk drive and disk for the file transfer. This disk **must** be Double Sided Double Density (720KB when formatted in DOS) and not Double Sided High Density (1.44MiB when formatted in DOS).
+* A PC floppy disk drive and disk for the file transfer. This disk **must** be Double Sided Double Density (720KiB when formatted in DOS) and not Double Sided High Density (1.44MiB when formatted in DOS).
 
 ## Setup
 ### Atari ST
