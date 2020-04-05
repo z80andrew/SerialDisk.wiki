@@ -41,27 +41,27 @@ This will be very slow, but is enough to check that everything has been set up c
 ### PC
 Extract the SerialDisk files from the compressed download to a folder.  
 
-## Additional setup (recommended)
+## Additional setup (optional)
 ### Run SerialDisk automatically when the Atari boots
-It is not possible to run .TOS files automatically by placing them in the AUTO folder. To run SerialDisk when the Atari boots, do the following:  
+To run SerialDisk when the Atari boots:
 
-1. Select (highlight) SERDISK2.TOS, then in the GEM menu select Options -> Install Application
-2. Ensure the Application Type is set to TOS
-3. Click install  
+1. Create a folder named AUTO on your boot drive if it does not already exist
+1. Copy SERDISK2.TOS and SERDISK.CFG to the AUTO folder
+2. Rename SERDISK2.TOS to SERDISK2.PRG
 
 SERDISK2.TOS will now automatically run after anything in the AUTO folder.  
 
-### XCONTROL serial port control panel
+### XCONTROL serial port control panel (recommended)
 
 [Download XCONTROL131.zip](https://github.com/z80andrew/SerialDisk/wiki/res/files/XCONTROL131.zip).  
 
-XCONTROL provides a simple way to change the configuration of the serial port on the Atari ST. **The baud rate can be set as high as 19200bps (2KBps) on an ST or STe.**
+XCONTROL provides a simple way to configure the serial port on the Atari ST. **The baud rate can be set as high as 19200bps (2KBps) on an ST or STe.**
 
 Copy **XCONTROL.ACC** (for USA) or **XCONT_UK.ACC** (for UK) and **MODEM.CPX** to the root directory of the floppy disk and restart the Atari ST.  
 
 In the GEM Desk menu there will now be a Control Panel option. This control panel has a Modem Setup option where you can configure the serial port.
 
-### Serial port driver HS-MODEM
+### Serial port driver HS-MODEM (recommended)
 
 [Download hsmoda07.zip](https://github.com/z80andrew/SerialDisk/wiki/res/files/hsmoda07.zip).  
 
