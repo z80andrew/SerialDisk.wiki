@@ -36,7 +36,7 @@ By default, the Atari ST will be configured to use:
 * Parity: None
 * Handshake: None
 
-This will be very slow, but is enough to check that everything has been set up correctly. To get more throughput and stability, additional configuration is needed on the Atari ST.
+This will be very slow, but is enough to check that everything has been set up correctly. To get more throughput and stability, follow the additional setup steps below.
 
 ### PC
 Extract the SerialDisk files from the compressed download to a folder.  
