@@ -49,8 +49,6 @@ To run SerialDisk when the Atari boots:
 1. Copy SERDISK2.TOS and SERDISK.CFG to the AUTO folder
 2. Rename SERDISK2.TOS to SERDISK2.PRG
 
-SERDISK2.TOS will now automatically run after anything in the AUTO folder.  
-
 ### XCONTROL serial port control panel (recommended)
 
 [Download XCONTROL131.zip](https://github.com/z80andrew/SerialDisk/wiki/res/files/XCONTROL131.zip).  
