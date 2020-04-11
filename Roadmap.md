@@ -27,7 +27,6 @@ Unsupported
 
 | Feature | Priority | Progress | Notes |
 | ------- | -------- | -------- | ----- |
-| Increase maximum virtual disk size beyond 32MiB | Medium | Blocked | Investigating how this can be achieved |  
 | Graphical user interface | Low | Not started | Needs to be cross-platform |  
 | Support additional languages | Low | Not started | Kanskje det ville være hyggelig for appen å snakke norsk ;) |  
 

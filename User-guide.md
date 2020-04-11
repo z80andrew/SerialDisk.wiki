@@ -43,11 +43,12 @@ Extract the SerialDisk files from the compressed download to a folder.
 
 ## Additional setup (optional)
 ### Run SerialDisk automatically when the Atari boots
-To run SerialDisk when the Atari boots:
+To run SerialDisk automatically when the Atari boots:
 
 1. Create a folder named AUTO on your boot drive if it does not already exist
-1. Copy SERDISK2.TOS and SERDISK.CFG to the AUTO folder
-2. Rename SERDISK2.TOS to SERDISK2.PRG
+2. Copy SERDISK2.TOS to the AUTO folder
+3. Rename SERDISK2.TOS to SERDISK2.PRG
+4. Copy SERDISK.CFG to the root of your boot drive
 
 ### XCONTROL serial port control panel (recommended)
 
