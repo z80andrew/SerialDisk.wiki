@@ -17,7 +17,7 @@
 
 [.NET Core on GitHub](https://github.com/dotnet/core)  
 
-[Download .NET Core 3.0](https://dotnet.microsoft.com/download/dotnet-core/3.0)  
+[Download .NET Core](https://dotnet.microsoft.com/download/dotnet-core)  
 
 ## What operating systems does SerialDisk support?
 Visit the development [[roadmap]] to see a detailed list of [[current and planned operating system support|Roadmap#operating-system-support]].
