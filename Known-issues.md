@@ -4,4 +4,4 @@ Please see the [issue tracker](https://github.com/z80andrew/SerialDisk/issues) f
 
 * If changes are made to the PC folder contents during serial communication, these changes are not reflected on the Atari  
 
-Changes are deliberately not synced while the Atari is communicating with the PC to avoid potential conflicts. As a workaround, press the escape key in TOS to refresh the folder view.
+Changes are deliberately not synced while the Atari is communicating with the PC to avoid potential conflicts. As a workaround, press the escape key in GEM to refresh the folder view.
