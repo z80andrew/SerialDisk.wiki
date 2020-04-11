@@ -9,7 +9,7 @@
 Software
 * [SerialDisk PC binaries](https://github.com/z80andrew/SerialDisk/releases)
 * SERDISK2.TOS Atari ST binary (included with SerialDisk binaries)
-* [.NET Core 3.0+ runtime installer](https://dotnet.microsoft.com/download/dotnet-core/3.0/runtime) (optional but recommended)
+* [.NET Core 3.0+ runtime installer](https://dotnet.microsoft.com/download/dotnet-core/current/runtime) (optional but recommended)
 
 Hardware
 * An Atari computer running TOS with an available serial port
@@ -22,7 +22,7 @@ Hardware
 ### Atari ST
 Connect the PC to the Atari using the null modem cable.
 
-[[Prepare a double density (720KiB) disk on a PC|Floppy-disk-guide]], then copy SERDISK2.TOS and SERDISK.CFG to it from the Atari folder.
+[[Prepare a double density (720KiB) disk on a PC|Floppy-disk-guide]], then copy SERDISK2.TOS and SERDISK.CFG to it.
 
 In GEM desktop, click on any drive icon to highlight it, then in the Options top menu select "Install Disk Drive". Choose "M" as the drive identifier. Optionally name it "SERIAL DISK" and click "Install". 
 If you save your desktop using the Options menu, you won't have to do this again next time you start your Atari ST.
