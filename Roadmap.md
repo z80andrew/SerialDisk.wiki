@@ -14,7 +14,7 @@ Future releases
 
 | OS name | Architecture | Development status | Additional notes |
 | ------- | ------------ | ------------------ | ---------------- |
-| MacOS   | x64          | Investigation      | SerialDisk runs but serial non-functional - more testing needed |
+| MacOS   | x64          | Investigation      | SerialDisk builds are available, but I have no way to test as I don't have a Mac |
 
 
 Unsupported  
