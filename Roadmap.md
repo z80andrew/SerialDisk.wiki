@@ -27,6 +27,6 @@ Unsupported
 
 | Feature | Priority | Progress | Notes |
 | ------- | -------- | -------- | ----- |
-| Graphical user interface | Low | Not started | Needs to be cross-platform |  
+| Graphical user interface | Low | Investigation | Needs to be cross-platform |  
 | Support additional languages | Low | Not started | Kanskje det ville være hyggelig for appen å snakke norsk ;) |  
 
