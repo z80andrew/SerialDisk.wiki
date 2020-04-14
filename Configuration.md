@@ -10,7 +10,7 @@ SERDISK.CFG structure:
 Valid drive identifiers are C-P.
 
 ### Disk buffer
-| Value | Disk size  | Buffer RAM |
+| Value | Maximum disk size  | Buffer RAM |
 | ----- | ---------- | ---------- |
 | 5 |  512 MiB   |  32 KiB    |
 | 4 |  256 MiB   |  16 KiB    |
