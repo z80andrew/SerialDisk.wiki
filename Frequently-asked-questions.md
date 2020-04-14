@@ -22,7 +22,7 @@
 ## What operating systems does SerialDisk support?
 Visit the development [[roadmap]] to see a detailed list of [[current and planned operating system support|Roadmap#operating-system-support]].
 
-SerialDisk will eventually run on all [operating systems supported by .NET Core.](https://github.com/dotnet/core/blob/master/release-notes/3.0/3.0-supported-os.md)
+SerialDisk will eventually run on all [operating systems supported by .NET Core.](https://docs.microsoft.com/en-us/dotnet/core/install/dependencies)
 
 ## I don't want to / can't install .NET Core. Can I still run SerialDisk?
 Yes! A "self-contained" version of each SerialDisk release is also available which does not require installation of .NET Core. The drawback is that this version is much larger and cannot take advantage of any updates to the .NET Core framework. 
