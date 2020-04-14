@@ -17,20 +17,18 @@
 
 [.NET Core on GitHub](https://github.com/dotnet/core)  
 
-[Download .NET Core](https://dotnet.microsoft.com/download/dotnet-core)  
+[Download .NET Core](https://dotnet.microsoft.com/download/)  
 
 ## What operating systems does SerialDisk support?
 Visit the development [[roadmap]] to see a detailed list of [[current and planned operating system support|Roadmap#operating-system-support]].
 
 SerialDisk will eventually run on all [operating systems supported by .NET Core.](https://github.com/dotnet/core/blob/master/release-notes/3.0/3.0-supported-os.md)
 
-Note that serial port support is not yet implemented in .NET Core for MacOS, so SerialDisk cannot work on this OS. It is likely to be implemented in the future though, so if this is important to you then [let Microsoft know](https://github.com/dotnet/core/issues) or persist in the doomed world you have created.
-
-## I don't want to / can't install the .NET Core runtime. Can I still run SerialDisk?
-Yes! A "self-contained" version of each SerialDisk release is also available which does not require installation of the .NET Core runtime library. The drawback is that this version is much larger and cannot take advantage of any updates to the .NET Core framework.
+## I don't want to / can't install .NET Core. Can I still run SerialDisk?
+Yes! A "self-contained" version of each SerialDisk release is also available which does not require installation of .NET Core. The drawback is that this version is much larger and cannot take advantage of any updates to the .NET Core framework. 
 
 ## What is the largest disk size I can specify?
-512MiB, due to the limits of TOS.
+512MiB, due to the limits of TOS. 
 
 ## Which Atari computers does SerialDisk work with?
 SerialDisk should work with any Atari computer with a serial port running GEMDOS. I have tested it with a UK Atari STe running TOS 1.62 and TOS 2.06. 
