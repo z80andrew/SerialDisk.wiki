@@ -2,7 +2,7 @@
 | --------- |
 | [Prerequisites](#Prerequisites) |
 | [Setup](#Setup) |
-| [Additional setup](#additional-setup-recommended) |
+| [Additional setup (optional)](#additional-setup-recommended) |
 | [Usage](#Usage) |
 
 ## Prerequisites
