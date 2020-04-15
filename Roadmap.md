@@ -27,6 +27,7 @@ Unsupported
 
 | Feature | Priority | Progress | Notes |
 | ------- | -------- | -------- | ----- |
+| MIDI port connection | Medium | Investigation | MIDI ports can provide increased speeds of 31250bps versus 19200bps over serial |  
 | Graphical user interface | Low | Investigation | Needs to be cross-platform |  
 | Support additional languages | Low | Not started | Kanskje det ville være hyggelig for appen å snakke norsk ;) |  
 
