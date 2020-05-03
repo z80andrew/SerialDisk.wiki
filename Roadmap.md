@@ -27,7 +27,7 @@ Unsupported
 
 | Feature | Priority | Progress | Notes |
 | ------- | -------- | -------- | ----- |
-| Data compression | High | Investigation |  As the data rate is limited, even moderate compression could save large amounts of time during transfers. GZip is natively supported in .NET Core, so I am looking into 68k inflate/deflate routines |  
+| Data compression | High | In progess|  See issues list |  
 | MIDI port connection | Low | On hold | MIDI ports can provide increased speeds of 31250bps versus 19200bps over serial. Unable to get cross-platform raw access to MIDI ports (APIs exist but they require MIDI message format compliance)  |  
 | Graphical user interface | Low | Investigation | Needs to be cross-platform |  
 | Support additional languages | Low | Not started | Kanskje det ville være hyggelig for appen å snakke norsk ;) |  
