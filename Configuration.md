@@ -38,6 +38,7 @@ If no configuration file is present, the virtual disk will be mounted as drive M
 | --------- | ------------ | ------- | ----------- |
 | disk-size | 32 - 512 | 32 | The size of the virtual disk in MiB. Maximum is 512MiB for TOS version 1.04+, otherwise 256MiB |
 | root-directory-sectors | Any number | 8 | The number of available sectors for file and folder entries in the root directory. Larger values allow more files in the root directory |
+| compression | True \| False | True | Enables or disables LZ4 compression when sending data from PC to the Atari |
 | port | Any present serial port name | COM1 (Windows) /dev/ttyS0 (Linux) | The COM port used for serial communication |
 | baud-rate | 0 - 19200 | 9600 | The data rate used to communicate with TOS. Higher values require hardware modifications. This must match the setting in TOS |
 | data-bits | 5 - 8 | 8 | The number of data bits used for a character. This must match the setting in TOS |
@@ -61,9 +62,10 @@ Any settings provided in a higher level will override those below it.
 
 These values have the highest precedence and will override any other specified configuration options.  
 
-`Options (default):`  
+`Options:`  
 `--disk-size <disk_size_in_MiB>`  
 `--root-directory-sectors <sectors>`  
+`--compression [True|False]`  
 `--port [port_name]`  
 `--baud-rate <baud_rate>`  
 `--data-bits <data_bits>`  
@@ -79,7 +81,8 @@ An optional configuration file `serialdisk.config` can be created in the same lo
 ```json
 {
   "LocalDirectoryName": ".",
-  "LoggingLevel": "Info",
+  "CompressionIsEnabled": true,
+  "LoggingLevel": 0,
 
   "SerialSettings": {
     "PortName": "COM1",
