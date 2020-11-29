@@ -1,10 +1,8 @@
- [[_TOC_]]
-
 [What is .NET?](#what-is-net)
 
 [What operating systems does SerialDisk support?](#what-operating-systems-does-serialdisk-support)
 
-[I don't want to / can't install the .NET runtime. Can I still run SerialDisk?](#i-dont-want-to-cant-install-net-can-i-still-run-serialdisk)
+[I don't want to / can't install .NET. Can I still run SerialDisk?](#i-dont-want-to--cant-install-net-can-i-still-run-serialdisk)
 
 [What is the largest disk size I can specify?](#what-is-the-largest-disk-size-i-can-specify)
 
