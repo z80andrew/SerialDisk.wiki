@@ -1,15 +1,15 @@
 | Contents  |
 | --------- |
-| [Prerequisites](#Prerequisites) |
-| [Setup](#Setup) |
-| [Additional setup (optional)](#additional-setup-recommended) |
-| [Usage](#Usage) |
+| [Prerequisites](#prerequisites) |
+| [Setup](#setup) |
+| [Additional setup (optional)](#additional-setup-optional) |
+| [Usage](#usage) |
 
 ## Prerequisites
 Software
 * [SerialDisk PC binaries](https://github.com/z80andrew/SerialDisk/releases)
 * SERDISK2.TOS Atari ST binary (included with SerialDisk binaries)
-* [.NET Core 3.0+ runtime installer](https://dotnet.microsoft.com/download/dotnet-core/current/runtime) (optional but recommended)
+* [.NET runtime installer](https://dotnet.microsoft.com/download/dotnet-core/current/runtime) (optional but recommended)
 
 Hardware
 * An Atari computer running TOS with an available serial port
@@ -47,7 +47,7 @@ To run SerialDisk automatically when the Atari boots:
 
 1. Create a folder named AUTO on your boot drive if it does not already exist
 2. Copy SERDISK2.TOS to the AUTO folder
-3. Rename SERDISK2.TOS to SERDISK2.PRG
+3. Rename SERDISK2.TOS to SERDISK2.PRG in the AUTO folder
 4. Copy SERDISK.CFG to the root of your boot drive
 
 ### XCONTROL serial port control panel (recommended)

@@ -33,7 +33,7 @@ GEM is the default partition type and requires no additional drivers.
 | 1.04+       | 512 - 8192 bytes       | 0x7FFF (15 bits) | 536,854,528 bytes (approx 512MiB) |  
 
 #### Why 15 bits?  
-Because for some reason, Atari decided to use a signed 16-bit integer for the number of clusters. If they had used an unsigned integer, 65,535 clusters would have been possible.  
+For some reason, Atari decided to use a signed 16-bit integer for the number of clusters. If they had used an unsigned integer, 65,535 clusters would have been possible.  
 
 ## The BIOS Parameter Block
 | Offset | Length (bytes) | Value |
@@ -63,6 +63,28 @@ Cluster values are slightly different to DOS FAT16.
 | 0x8000 - 0xFFEF|  (impossible)         |
 | 0xFFF0 - 0xFFF7|  bad sector           |
 | 0xFFF8 - 0xFFFF|  end of cluster chain |
+
+## TOS disk write process for a new file
+
+### Update target directory
+- Read the target directory cluster
+- Add new file metadata into the cluster (e.g. filename). First cluster is unassigned i.e 0
+- Update entire directory cluster
+- Find a free cluster in the FAT
+- Read the target directory cluster
+- Assign free cluster index to the new file metadata
+- Update entire directory cluster
+
+### Write file to disk  
+
+For each cluster in the file:
+- Write file data to cluster  
+- If this is not the last cluster:
+  - get next free cluster from the FAT
+  - Assign new cluster index to the current cluster in FAT
+  - Go back to write file data
+- If this is the last cluster,  set FAT entry for this cluster to 0xFFFF  
+
 
 ***
 References  

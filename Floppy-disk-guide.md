@@ -19,4 +19,4 @@ The easiest ways to tell between the two disk types are:
 * High density disks typically have HD printed on them, near the metal disk cover.
 * High density disks have two holes: one near the left of the disk (which can be blocked to enable writing) and another to the right. Double density disks only have the write-protect hole to the left of the disk.  
 
-It is **possible** to format a double density disk as high density and vice versa, but it will probably not be very reliable.
+It is _possible_ to format a double density disk as high density and vice versa, but it will probably not be very reliable.

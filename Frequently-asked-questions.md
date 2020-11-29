@@ -1,8 +1,10 @@
-[What is .NET Core?](#what-is-net-core)
+ [[_TOC_]]
+
+[What is .NET?](#what-is-net)
 
 [What operating systems does SerialDisk support?](#what-operating-systems-does-serialdisk-support)
 
-[I don't want to / can't install the .NET Core runtime.](#i-dont-want-to--cant-install-the-net-core-runtime-can-i-still-run-serialdisk)
+[I don't want to / can't install the .NET runtime. Can I still run SerialDisk?](#i-dont-want-to-cant-install-net-can-i-still-run-serialdisk)
 
 [What is the largest disk size I can specify?](#what-is-the-largest-disk-size-i-can-specify)
 
@@ -10,22 +12,22 @@
 
 [How do I increase the connection speed?](#how-do-i-increase-the-connection-speed)
 
-[What can I do if the serial connection is unreliable?](#what-can-i-do-if-the-serial-connection-is-unreliable)
+[What can I do if the serial connection is unreliable?](#what-can-i-do-if-the-serial-connection-is-unreliable) 
 
-## What is .NET Core?
-.NET Core is a suite of tools that allow the same code to run on a variety of operating systems. It is similar to Mono.
+## What is .NET?
+.NET is a suite of tools that allow the same code to run on a variety of operating systems. It is similar to Mono.
 
-[.NET Core on GitHub](https://github.com/dotnet/core)  
+[.NET on GitHub](https://github.com/dotnet/core)  
 
-[Download .NET Core](https://dotnet.microsoft.com/download/)  
+[Download .NET](https://dotnet.microsoft.com/download/)  
 
 ## What operating systems does SerialDisk support?
 Visit the development [[roadmap]] to see a detailed list of [[current and planned operating system support|Roadmap#operating-system-support]].
 
-SerialDisk will eventually run on all [operating systems supported by .NET Core.](https://docs.microsoft.com/en-us/dotnet/core/install/dependencies)
+SerialDisk will eventually run on all [operating systems supported by .NET.](https://docs.microsoft.com/en-us/dotnet/core/install/dependencies)
 
-## I don't want to / can't install .NET Core. Can I still run SerialDisk?
-Yes! A "self-contained" version of each SerialDisk release is also available which does not require installation of .NET Core. The drawback is that this version is much larger and cannot take advantage of any updates to the .NET Core framework. 
+## I don't want to / can't install .NET. Can I still run SerialDisk?
+Yes! A "self-contained" version of each SerialDisk release is also available which does not require installation of .NET. The drawback is that this version is much larger and cannot take advantage of any updates to the .NET framework. 
 
 ## What is the largest disk size I can specify?
 512MiB, due to the limits of TOS. 

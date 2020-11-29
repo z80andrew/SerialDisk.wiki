@@ -4,7 +4,7 @@ SERDISK2.TOS will load configuration settings from SERDISK.CFG, if present.
 
 SERDISK.CFG structure: 
 
-[Drive letter][Disk buffer]
+\[Drive letter\]\[Disk buffer\]\[Compression flag\]
 
 ### Drive letter
 Valid drive identifiers are C-P.
@@ -18,15 +18,16 @@ Valid drive identifiers are C-P.
 | 2 |   64 MiB   |   4 KiB    |
 | 1 |   32 MiB   |   0 KiB    |
 
+### Output compression flag
+Disable or enable compression when sending data.  
+0: Compression disabled.  
+1: Compression enabled.
+
 ### Examples:
-
-M5
-
-Drive letter M with a maximum size of 512MiB
-
-P3
-
-Driver letter P with a maximum size of 128MiB
+| Config  | Description |
+| --- | ------------------------------------------------------------------ |  
+| M51 | Drive letter M with a maximum size of 512MiB. Compression enabled. |  
+| P30 | Driver letter P with a maximum size of 128MiB. Compression disabled. |  
 
 If no configuration file is present, the virtual disk will be mounted as drive M with a maximum size of 512MiB.
 
@@ -45,7 +46,7 @@ If no configuration file is present, the virtual disk will be mounted as drive M
 | stop-bits | None \| One \| Two \| OnePointFive | One | Number of bits to be sent after each character. Used for synchronisation. This must match the setting in TOS |
 | parity | None \| Odd \| Even | None | Parity used for basic error checking. This must match the setting in TOS |
 | handshake | None \| XOnXOff \| RequestToSend \| RequestToSendXOnXOff | None | aka flow control. Used for managing data transmission. This must match the setting in TOS. RequestToSend = Rts/Cts in TOS |
-| logging-level | Verbose \| Info \| Warn \| Error | Info | Controls the amount of information shown to the user | 
+| logging-level | All \| Debug \| Info | Info | Controls the amount of information recorded | 
 | log-filename | Valid path to a new or existing file | N/A | Specifies a file to write logging data | 
 
 ### Configuration 
@@ -81,7 +82,7 @@ An optional configuration file `serialdisk.config` can be created in the same lo
 ```json
 {
   "LocalDirectoryName": ".",
-  "CompressionIsEnabled": true,
+  "IsCompressionEnabled": true,
   "LoggingLevel": 0,
 
   "SerialSettings": {
