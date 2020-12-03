@@ -115,11 +115,11 @@ Usage:
 Example usage:  
 `SerialDisk.exe --port COM1 c:\atari`
 
-### Linux x64 / Linux ARM
+### Linux / Linux ARM / macOS
 
 Run `./SerialDisk --help` to view available parameters and serial ports.
 
-Grant read/write access to your serial port (your device name may differ) with `sudo chmod a+rw /dev/ttyUSB0`  
+If needed, grant read/write access to your serial port (your device name may differ) with `sudo chmod a+rw /dev/ttyUSB0`  
 
 Ensure the current user has read/write permissions for the target folder.
 
@@ -127,7 +127,7 @@ Usage:
 `./SerialDisk [Options] [virtual_disk_path]`  
 
 Example usage:  
-`./SerialDisk --port /dev/ttyUSB0 /ubuntu/home/atari`
+`./SerialDisk --port /dev/ttyUSB0 /user/home/atari`
 
 ***
 

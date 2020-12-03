@@ -7,13 +7,13 @@
 | Linux   | x64          | Supported since v2.1       |
 | Linux   | ARM64        | Supported since v2.1       |
 | Linux   | ARM32        | Supported since v2.1            |
-| macOS   | x64          | In preview since v2.5            |
+| macOS   | x64          | Supported since v2.5            |
 
 ## Unsupported operating systems
 
-| OS name | Architecture | Development status | Additional notes |
-| ------- | ------------ | ------------------ | ---------------- |
-| Linux   | x86          | Blocked            | Not supported by .NET |
+| OS name | Architecture |        Notes          |
+| ------- | ------------ |   ----------------    |
+| Linux   | x86          | Not supported by .NET |
 
 ## Planned features  
 
