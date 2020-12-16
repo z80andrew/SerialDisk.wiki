@@ -1,24 +1,11 @@
 ## Supported operating systems
 
-| OS name | Architecture | Support status |
-| ------- | ------------ | ------------------ |
-| Windows | x64          | Supported since v2.0          |
-| Windows | x86          | Supported since v2.2      |
-| Linux   | x64          | Supported since v2.1       |
-| Linux   | ARM64        | Supported since v2.1       |
-| Linux   | ARM32        | Supported since v2.1            |
-| macOS   | x64          | Supported since v2.5            |
-
-## Unsupported operating systems
-
-| OS name | Architecture |        Notes          |
-| ------- | ------------ |   ----------------    |
-| Linux   | x86          | Not supported by .NET |
+Please see the official list of [supported operating systems for .NET 5](https://github.com/dotnet/core/blob/master/release-notes/5.0/5.0-supported-os.md).
 
 ## Planned features  
 
 | Feature | Priority | Progress | Notes |
 | ------- | -------- | -------- | ----- |
+| Atari parallel port connection | Medium | Investigating whether an Arduino can be used as a USB -> Parallel converter |  
 | Graphical user interface | Low | Investigation | Needs to be cross-platform |  
-| Support additional languages | Low | Not started | Kanskje det ville være hyggelig for appen å snakke norsk ;) |  
 
