@@ -11,7 +11,7 @@ Changes are deliberately not synced while the Atari is communicating with the PC
 If you experience other problems with SerialDisk, try the following:
 
 * Use the default serial settings i.e: baudrate 9600, 8 data bits, 1 stop bit, no parity.
-* Disable compression and set buffer RAM to zero in the [TOS configuration file](../Configuration#tos-configuration).
+* Disable compression and set buffer RAM to zero (32MiB maximum virtual disk size) in the [TOS configuration file](../Configuration#tos-configuration).
 * Use a 32MiB virtual disk and disable compression when launching SerialDisk on PC via [launch parameters](../Configuration#pc-configuration).
 
 If you still experience issues, then please [create a new issue ticket](https://github.com/z80andrew/SerialDisk/issues) or [contact me](../#contact) for further assistance.
