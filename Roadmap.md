@@ -6,6 +6,6 @@ Please see the official list of [supported operating systems for .NET 5](https:/
 
 | Feature | Priority | Progress | Notes |
 | ------- | -------- | -------- | ----- |
-| Atari parallel port connection | Medium | Investigating whether an Arduino can be used as a USB -> Parallel converter |  
-| Graphical user interface | Low | Investigation | Needs to be cross-platform |  
+| Atari parallel port connection | Medium | On hold |  
+| Graphical user interface | Low | Prototyping| Needs to be cross-platform |  
 
