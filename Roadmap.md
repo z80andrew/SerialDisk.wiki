@@ -7,5 +7,5 @@ Please see the official list of [supported operating systems for .NET 5](https:/
 | Feature | Priority | Progress | Notes |
 | ------- | -------- | -------- | ----- |
 | Atari parallel port connection | Medium | On hold |  
-| Graphical user interface | Low | Prototyping | [In progress](../Design-documents) using AvaloniaUI |  
+| Graphical user interface | Low | Prototyping | [In progress](Design-documents) using AvaloniaUI |  
 
