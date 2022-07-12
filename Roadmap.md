@@ -1,6 +1,6 @@
 ## Supported operating systems
 
-Please see the official list of [supported operating systems for .NET 5](https://github.com/dotnet/core/blob/master/release-notes/5.0/5.0-supported-os.md).
+Please see the official list of [supported operating systems for .NET 6](https://github.com/dotnet/core/blob/main/release-notes/6.0/supported-os.md).
 
 ## Planned features  
 
