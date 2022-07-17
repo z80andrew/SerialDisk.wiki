@@ -8,7 +8,9 @@ By default, SerialDisk allocates a new disk buffer to enable large virtual disks
 
 * If changes are made to the PC folder contents during serial communication, these changes are not reflected on the Atari 
 
-Changes are deliberately not synced while the Atari is communicating with the PC to avoid potential conflicts. Pressing Ctrl-R on PC will manually reimport the contents of the local disk. Pressing Esc on the Atari folder view in TOS will then refresh the current directory contents.
+Changes are deliberately not synced while the Atari is communicating with the PC to avoid potential conflicts. 
+
+Pres Ctrl-R on PC to manually reimport the contents of the local disk, and then press Esc on the Atari folder view in TOS to refresh the current directory contents.
 
 ## Troubleshooting
 
