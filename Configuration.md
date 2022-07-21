@@ -10,13 +10,40 @@ SERDISK.CFG structure:
 Valid drive identifiers are C-P.
 
 ### Disk buffer
-| Value | Maximum disk size  | Buffer RAM |
-| ----- | ---------- | ---------- |
-| 5 |  512 MiB   |  32 KiB    |
-| 4 |  256 MiB   |  16 KiB    |
-| 3 |  128 MiB   |   8 KiB    |
-| 2 |   64 MiB   |   4 KiB    |
-| 1 |   32 MiB   |   0 KiB    |
+
+| Value | Maximum disk size  |
+| ----- | ---------- |
+| 5 |  512 MiB   |
+| 4 |  256 MiB   |
+| 3 |  128 MiB   |
+| 2 |   64 MiB   |
+| 1 |   32 MiB   |
+
+Note that this sets the _maximum_ available disk size. It doesn't need to exactly match the size of the virtual disk you wish to use.
+
+**!! Important !!**
+
+When using a separate hard disk driver such as ICD or AHDI, always leave this setting as 1 and configure the disk buffer with the tools included with your drivers.
+
+e.g. for AHDI
+
+<a href="https://github.com/z80andrew/SerialDisk/wiki/res/image/Configuration/AHDI_config.png" target="_blank"> <img src="https://github.com/z80andrew/SerialDisk/wiki/res/image/Configuration/AHDI_config.png" alt="AHDI configuration screen" height="250"/> </a>
+
+and for ICD
+
+<a href="https://github.com/z80andrew/SerialDisk/wiki/res/image/Configuration/ICD_config.png" target="_blank"> <img src="https://github.com/z80andrew/SerialDisk/wiki/res/image/Configuration/ICD_config.png" alt="ICD configuration screen" height="250"/> </a>
+
+As a guide, the sector sizes should be:
+
+| Maximum disk size  | Sector size |
+| ---------- | ---------- |
+|  512 MiB   |  8192    |
+|  256 MiB   |  4096    |
+|  128 MiB   |  2048    |
+|  64 MiB   |  1024    |
+|  32 MiB   |  512    |
+
+Please check your driver documentation for details.
 
 ### Output compression flag
 Disable or enable compression when sending data.  
