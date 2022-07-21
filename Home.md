@@ -14,7 +14,7 @@ Visit the [releases](https://github.com/z80andrew/SerialDisk/releases) page to g
 ## Help
 [[User guide]]  
 [[Configuration]]   
-[[Known issues]]  
+[Known issues](../wiki/Known-issues-&amp;-troubleshooting)  
 [[Frequently asked questions]]  
 
 ## Planned features  
