@@ -1,29 +1,24 @@
 ## TOS Configuration
 
-SERDISK2.TOS will load configuration settings from SERDISK.CFG, if present.
+SERDISK3.TOS will load configuration settings from SERDISK.CFG, if present.
 
 SERDISK.CFG structure: 
 
-\[Drive letter\]\[Disk buffer\]\[Compression flag\]
+\[Disk letter\]\[Large disk\]\[Port\]
 
 ### Drive letter
 Valid drive identifiers are C-P.
 
 ### Disk buffer
 
-| Value | Maximum disk size  |
-| ----- | ---------- |
-| 5 |  512 MiB   |
-| 4 |  256 MiB   |
-| 3 |  128 MiB   |
-| 2 |   64 MiB   |
-| 1 |   32 MiB   |
-
-Note that this sets the _maximum_ available disk size. It doesn't need to exactly match the size of the virtual disk you wish to use.
+| # |      Maximum disk size        |
+|---|-------------------------------|
+| 0 | 32MiB or as set by HDD driver |
+| 1 |         512 MiB               |
 
 **!! Important !!**
 
-When using a separate hard disk driver such as ICD or AHDI, always leave this setting as 1 and configure the disk buffer with the tools included with your drivers.
+When using a separate hard disk driver such as ICD or AHDI, always leave this setting as 0 and configure the disk buffer with the tools included with your drivers.
 
 e.g. for AHDI
 
@@ -45,16 +40,22 @@ As a guide, the sector sizes should be:
 
 Please check your driver documentation for details.
 
-### Output compression flag
-Disable or enable compression when sending data.  
-0: Compression disabled.  
-1: Compression enabled.
+### Serial port
+Sets the serial port to use.
+
+| # |      Serial port          |
+|---|---------------------------|
+| 1 | ST/STe/Falcon modem port  |
+| 6 |    TT modem-1 port        |
+| 7 |    TT modem-2 port        |
+| 8 |    TT serial-1 port       |
+| 9 |    TT serial-2 port       |
 
 ### Examples:
 | Config  | Description |
 | --- | ------------------------------------------------------------------ |  
-| M51 | Drive letter M with a maximum size of 512MiB. Compression enabled. |  
-| P30 | Driver letter P with a maximum size of 128MiB. Compression disabled. |  
+| M11 | Drive letter M with a maximum size of 512MiB on the modem port. |  
+| P06 | Driver letter P with a maximum size of 32MiB (unless a HDD driver is installed) on TT modem-1 port. |  
 
 If no configuration file is present, the virtual disk will be mounted as drive M with a maximum size of 512MiB.
 
@@ -65,8 +66,9 @@ If no configuration file is present, the virtual disk will be mounted as drive M
 | Parameter | Valid values | Default | Description |
 | --------- | ------------ | ------- | ----------- |
 | disk-size | 32 - 512 | 32 | The size of the virtual disk in MiB. Maximum is 512MiB for TOS version 1.04+, otherwise 256MiB |
+| tos-version | TOS100 \| TOS104 | TOS104 | Sets disk compatibility mode to TOS 1.0/1.02 or TOS 1.04+ (see disk-size parameter) |
 | root-directory-sectors | Any number | 8 | The number of available sectors for file and folder entries in the root directory. Larger values allow more files in the root directory |
-| compression | True \| False | True | Enables or disables LZ4 compression when sending data from PC to the Atari |
+| compression | True \| False | True | Enables or disables compression when sending and receiving data |
 | port | Any present serial port name | COM1 (Windows) <br/> /dev/ttyS0 (Linux) <br/> /dev/cu.usbserial (macOS) | The COM port used for serial communication |
 | baud-rate | 0 - 19200 | 9600 | The data rate used to communicate with TOS. Higher values require hardware modifications. This must match the setting in TOS |
 | data-bits | 5 - 8 | 8 | The number of data bits used for a character. This must match the setting in TOS |
@@ -88,20 +90,7 @@ Any settings provided in a higher level will override those below it.
 
 #### Command-line parameters  
 
-These values have the highest precedence and will override any other specified configuration options.  
-
-`Options:`  
-`--disk-size <disk_size_in_MiB>`  
-`--root-directory-sectors <sectors>`  
-`--compression [True|False]`  
-`--port [port_name]`  
-`--baud-rate <baud_rate>`  
-`--data-bits <data_bits>`  
-`--stop-bits [stop_bits]`  
-`--parity [parity}`  
-`--handshake [handshake]`  
-`--logging-level [logging_level]`  
-`--log-filename [log_file_name]`  
+These values have the highest precedence and will override any other specified configuration options. Use `SerialDisk --help` to view available parameters.
 
 #### Configuration file  
 An optional configuration file `serialdisk.config` can be created in the same location as the executable. It is a JSON-formatted text file with the following structure:
@@ -127,5 +116,3 @@ An optional configuration file `serialdisk.config` can be created in the same lo
   }
 }
 ```  
-The values given in this file will override the application defaults.  
-Command-line parameters will override the values in the configuration file.

@@ -8,8 +8,7 @@
 ## Prerequisites
 Software
 * [SerialDisk PC binaries](https://github.com/z80andrew/SerialDisk/releases)
-* SERDISK2.TOS Atari ST binary (included with SerialDisk binaries)
-* [.NET runtime installer](https://dotnet.microsoft.com/download/dotnet-core/current/runtime) (optional but recommended)
+* SERDISK3.TOS Atari ST binary (included with SerialDisk binaries)
 
 Hardware
 * An Atari computer running TOS with an available serial port
@@ -22,12 +21,12 @@ Hardware
 ### Atari ST
 Connect the PC to the Atari using the null modem cable.
 
-[[Prepare a double density (720KiB) disk on a PC|Floppy-disk-guide]], then copy SERDISK2.TOS and SERDISK.CFG to it.
+[[Prepare a double density (720KiB) disk on a PC|Floppy-disk-guide]], then copy SERDISK3.TOS and SERDISK.CFG to it.
 
 In GEM desktop, click on any drive icon to highlight it, then in the Options top menu select "Install Disk Drive". Choose "M" as the drive identifier. Optionally name it "SERIAL DISK" and click "Install". 
-If you save your desktop using the Options menu, you won't have to do this again next time you start your Atari ST.
+If you save your desktop using the Options menu, you won't have to do this again next time you start your Atari.
 
-Run SERDISK2.TOS from the floppy disk. It will return to the desktop when it has loaded.
+Run SERDISK3.TOS from the floppy disk. It will return to the desktop when it has loaded.
 
 By default, the Atari ST will be configured to use:  
 * Baud rate: 9600bps
@@ -36,37 +35,30 @@ By default, the Atari ST will be configured to use:
 * Parity: None
 * Handshake: None
 
-This will be very slow, but is enough to check that everything has been set up correctly. To get more throughput and stability, follow the additional setup steps below.
+This will be slow, but is enough to check that everything has been set up correctly. To get more throughput and stability, follow the additional setup steps below.
 
-### PC
+### PC 
 Extract the SerialDisk files from the compressed download to a folder.  
 
-## Additional setup (optional)
-### Run SerialDisk automatically when the Atari boots
-To run SerialDisk automatically when the Atari boots:
+## Additional setup (optional) 
 
-1. Create a folder named AUTO on your boot drive if it does not already exist
-2. Copy SERDISK2.TOS to the AUTO folder
-3. Rename SERDISK2.TOS to SERDISK2.PRG in the AUTO folder
-4. Copy SERDISK.CFG to the root of your boot drive
-
-### XCONTROL serial port control panel (recommended)
+### Install XCONTROL serial port control panel (recommended) 
 
 [Download XCONTROL131.zip](https://github.com/z80andrew/SerialDisk/wiki/res/files/XCONTROL131.zip).  
 
 XCONTROL provides a simple way to configure the serial port on the Atari ST. **The baud rate can be set as high as 19200bps (2KBps) on an ST or STe.**
 
-Copy **XCONTROL.ACC** (for USA) or **XCONT_UK.ACC** (for UK) and **MODEM.CPX** to the root directory of the floppy disk and restart the Atari ST.  
+Copy **XCONTROL.ACC** (for USA) or **XCONT_UK.ACC** (for UK) and **MODEM.CPX** to the root directory of a floppy or hard disk and restart the Atari ST.  
 
 In the GEM Desk menu there will now be a Control Panel option. This control panel has a Modem Setup option where you can configure the serial port.
 
-### Serial port driver HS-MODEM (recommended)
+### Install serial port driver HS-MODEM (recommended)
 
 [Download hsmoda07.zip](https://github.com/z80andrew/SerialDisk/wiki/res/files/hsmoda07.zip).  
 
-Installing this driver fixes some bugs in the inbuilt serial drivers on the Atari, and makes the connection more reliable and error-free.  
+Installing this driver fixes some bugs in the inbuilt serial drivers on the Atari, and makes the connection more reliable.  
 
-Put DRVIN.PRG into the AUTO folder on your disk, followed by MFP.PRG (use SCC.PRG with MegaSTe, TT, or Falcon), then SETTER.TTP. **The order in which the files are copied is very important!**  
+Put DRVIN.PRG into the AUTO folder on your disk, followed by MFP.PRG (use SCC.PRG with MegaSTe, TT, or Falcon), then SETTER.TTP. **The order in which the files are copied is important!**  
 
 DRVIN.PRG has two user options. FASTINT should be "on", EXOPEN "off".
 
@@ -101,30 +93,39 @@ Atari World recommended setting for MegaSTe and Falcon (SCC.PRG):
 
 Now HS-MODEM is configured. Restart your Atari and the new drivers will be loaded.  
 
-## Usage
+### Run SerialDisk automatically when the Atari boots
+To run SerialDisk automatically when the Atari boots:
 
-SerialDisk must be run from a command prompt / terminal.  
+1. Create a folder named AUTO on your boot drive if it does not already exist 
+2. Copy SERDISK3.TOS and SERDISK.CFG to the AUTO folder 
+3. Rename SERDISK3.TOS in the AUTO folder to SERDISK3.PRG 
 
-### Windows
+## Usage 
+
+### SerialDisk (UI) 
+
+#### Windows / Linux / Linux ARM / macOS 
+
+Run the SerialDiskUI executable / app file
+
+### SerialDisk (CLI) 
+
+SerialDiskCLI must be run from a command prompt / terminal.  
+
+#### Windows 
 
 Run `SerialDisk.exe --help` to view available parameters and serial ports.
-
-Usage:  
-`SerialDisk.exe [Options] [virtual_disk_path]`  
 
 Example usage:  
 `SerialDisk.exe --port COM1 c:\atari`
 
-### Linux / Linux ARM / macOS
+#### Linux / Linux ARM / macOS 
 
 Run `./SerialDisk --help` to view available parameters and serial ports.
 
-If needed, grant read/write access to your serial port (your device name may differ) with `sudo chmod a+rw /dev/ttyUSB0`  
+If needed, grant read/write access to your serial port with `sudo chmod a+rw /dev/ttyUSB0` (your device name may differ) 
 
-Ensure the current user has read/write permissions for the target folder.
-
-Usage:  
-`./SerialDisk [Options] [virtual_disk_path]`  
+Ensure the current user has read/write permissions for the chosen virtual disk folder.
 
 Example usage:  
 `./SerialDisk --port /dev/ttyUSB0 /user/home/atari`

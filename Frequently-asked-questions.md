@@ -1,9 +1,3 @@
-[What is .NET?](#what-is-net)
-
-[What operating systems does SerialDisk support?](#what-operating-systems-does-serialdisk-support)
-
-[I don't want to / can't install .NET. Can I still run SerialDisk?](#i-dont-want-to--cant-install-net-can-i-still-run-serialdisk)
-
 [What is the largest disk size I can specify?](#what-is-the-largest-disk-size-i-can-specify)
 
 [Which Atari computers does SerialDisk work with?](#which-atari-computers-does-serialdisk-work-with)  
@@ -12,24 +6,11 @@
 
 [What can I do if the serial connection is unreliable?](#what-can-i-do-if-the-serial-connection-is-unreliable) 
 
-## What is .NET?
-.NET is a suite of tools that allow the same code to run on a variety of operating systems. It is similar to Mono.
-
-[.NET on GitHub](https://github.com/dotnet/core)  
-
-[Download .NET](https://dotnet.microsoft.com/download/)  
-
-## What operating systems does SerialDisk support?
-Visit the development [[roadmap]] to see a detailed list of [[current and planned operating system support|Roadmap#operating-system-support]]. 
-
-## I don't want to / can't install .NET. Can I still run SerialDisk?
-Yes! A "self-contained" version of each SerialDisk release is also available which does not require installation of .NET. The drawback is that this version is much larger and cannot take advantage of any updates to the .NET framework. 
-
 ## What is the largest disk size I can specify?
 512MiB, due to the limits of TOS. 
 
 ## Which Atari computers does SerialDisk work with?
-SerialDisk should work with any Atari computer with a serial port running GEMDOS. I have tested it with a UK Atari STe running TOS 1.62 and TOS 2.06. 
+SerialDisk should work with any Atari computer with a serial port running GEMDOS. It has been tested on an Atari STe running TOS 1.62 and TOS 2.06, and an Atari TT. 
 
 ## How do I increase the connection speed?  
 Install the [[serial port control panel|User-guide#xcontrol-serial-port-control-panel]] and [[HS-MODEM driver|User-guide#serial-port-driver-hs-modem]] as detailed in the user guide.
