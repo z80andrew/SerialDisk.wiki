@@ -12,7 +12,7 @@ Software
 
 Hardware
 * An Atari computer running TOS with an available serial port
-* A PC running a [[supported operating system|Roadmap#operating-system-support]]
+* A PC running a [supported operating system](https://github.com/z80andrew/SerialDisk/releases)
 * A PC RS232 serial port. If using a USB-serial adapter I strongly suggest avoiding anything with a CH340 chipset
 * A null-modem RS232 cable
 * A PC floppy disk drive and disk for the file transfer. This disk **must** be Double Sided Double Density (720KiB when formatted in DOS) and not Double Sided High Density (1.44MiB when formatted in DOS).
@@ -38,7 +38,12 @@ By default, the Atari ST will be configured to use:
 This will be slow, but is enough to check that everything has been set up correctly. To get more throughput and stability, follow the additional setup steps below.
 
 ### PC 
-Extract the SerialDisk files from the compressed download to a folder.  
+
+#### Windows / Linux
+Extract the SerialDisk files from the compressed download to a folder
+
+#### macOS
+Copy the SerialDisk app from the dmg to a folder on your disk drive
 
 ## Additional setup (optional) 
 
@@ -102,33 +107,37 @@ To run SerialDisk automatically when the Atari boots:
 
 ## Usage 
 
-### SerialDisk (UI) 
+### SerialDisk (Standard interface) 
 
-#### Windows / Linux / Linux ARM / macOS 
+#### Windows / Linux / macOS 
 
-Run the SerialDiskUI executable / app file
+Run the SerialDiskUI executable file
 
-### SerialDisk (CLI) 
+#### macOS
+
+Run the SerialDisk app
+
+### SerialDisk (Command-line interface) 
 
 SerialDiskCLI must be run from a command prompt / terminal.  
 
 #### Windows 
 
-Run `SerialDisk.exe --help` to view available parameters and serial ports.
+Run `SerialDiskCLI.exe --help` to view available parameters and serial ports.
 
 Example usage:  
-`SerialDisk.exe --port COM1 c:\atari`
+`SerialDiskCLI.exe --port COM1 c:\atari`
 
 #### Linux / Linux ARM / macOS 
 
-Run `./SerialDisk --help` to view available parameters and serial ports.
+Run `./SerialDiskCLI --help` to view available parameters and serial ports.
 
 If needed, grant read/write access to your serial port with `sudo chmod a+rw /dev/ttyUSB0` (your device name may differ) 
 
 Ensure the current user has read/write permissions for the chosen virtual disk folder.
 
 Example usage:  
-`./SerialDisk --port /dev/ttyUSB0 /user/home/atari`
+`./SerialDiskCLI --port /dev/ttyUSB0 /user/home/atari`
 
 ***
 
