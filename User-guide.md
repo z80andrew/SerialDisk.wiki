@@ -21,7 +21,7 @@ Hardware
 ### Atari ST
 Connect the PC to the Atari using the null modem cable.
 
-[[Prepare a double density (720KiB) disk on a PC|Floppy-disk-guide]], then copy SERDISK3.TOS and SERDISK.CFG to it.
+[[Prepare a double density (720KiB) disk on a PC|Floppy-disk-guide]], then copy SERDISK3.TOS, SERDISK.RES and SERDISK.CFG to it.
 
 In GEM desktop, click on any drive icon to highlight it, then in the Options top menu select "Install Disk Drive". Choose "M" as the drive identifier. Optionally name it "SERIAL DISK" and click "Install". 
 If you save your desktop using the Options menu, you won't have to do this again next time you start your Atari.
@@ -97,7 +97,7 @@ Now HS-MODEM is configured. Restart your Atari and the new drivers will be loade
 To run SerialDisk automatically when the Atari boots:
 
 1. Create a folder named AUTO on your boot drive if it does not already exist 
-2. Copy SERDISK3.TOS and SERDISK.CFG to the AUTO folder 
+2. Copy SERDISK3.TOS, SERDISK.RES and SERDISK.CFG to the AUTO folder 
 3. Rename SERDISK3.TOS in the AUTO folder to SERDISK3.PRG 
 
 ## Usage 
