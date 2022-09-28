@@ -57,7 +57,7 @@ Sets the serial port to use.
 | M11 | Drive letter M with a maximum size of 512MiB on the modem port. |  
 | P06 | Driver letter P with a maximum size of 32MiB (unless a HDD driver is installed) on TT modem-1 port. |  
 
-If no configuration file is present, the virtual disk will be mounted as drive M with a maximum size of 512MiB.
+If no configuration file is present, the virtual disk will be mounted as drive M with a maximum size of 32MiB.
 
 ## PC Configuration
 
