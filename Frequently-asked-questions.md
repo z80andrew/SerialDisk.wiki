@@ -17,7 +17,7 @@ Install the [[serial port control panel|User-guide#xcontrol-serial-port-control-
 
 **An unmodified Atari ST/STe has a maximum transfer speed of 19200bps (2KBps).**
 
-There is a [hardware modification](https://github.com/z80andrew/SerialDisk/wiki/res/files/Atari_ST_serial_port_upgrade.zip) which can increase the maximum possible serial speed on an Atari ST.  
+There is a [hardware modification](./res/files/Atari_ST_serial_port_upgrade.zip) which can increase the maximum possible serial speed on an Atari ST.  
 
 ## What can I do if the serial connection is unreliable?
 You can try the following:
