@@ -7,12 +7,12 @@
 
 ## Prerequisites
 Software
-* [SerialDisk PC binaries](https://github.com/z80andrew/SerialDisk/releases)
+* [SerialDisk PC binaries](../releases)
 * SERDISK3.TOS Atari ST binary (included with SerialDisk download)
 
 Hardware
 * An Atari computer running TOS with an available serial port
-* A PC running a [supported operating system](https://github.com/z80andrew/SerialDisk/releases)
+* A PC running a [supported operating system](../releases)
 * A PC RS232 serial port. If using a USB-serial adapter I strongly suggest avoiding anything with a CH340 chipset
 * A null-modem RS232 cable
 * A PC floppy disk drive and disk for the file transfer. This disk **must** be Double Sided Double Density (720KiB when formatted in DOS) and not Double Sided High Density (1.44MiB when formatted in DOS).
@@ -49,7 +49,7 @@ Copy the SerialDisk app from the dmg to a folder on your disk drive
 
 ### Install XCONTROL serial port control panel (recommended) 
 
-[Download XCONTROL131.zip](https://github.com/z80andrew/SerialDisk/wiki/res/files/XCONTROL131.zip).  
+[Download XCONTROL131.zip](./res/files/XCONTROL131.zip).  
 
 XCONTROL provides a simple way to configure the serial port on the Atari ST. **The baud rate can be set as high as 19200bps (2KBps) on an ST or STe.**
 
@@ -59,7 +59,7 @@ In the GEM Desk menu there will now be a Control Panel option. This control pane
 
 ### Install serial port driver HS-MODEM (recommended)
 
-[Download hsmoda07.zip](https://github.com/z80andrew/SerialDisk/wiki/res/files/hsmoda07.zip).  
+[Download hsmoda07.zip](./res/files/hsmoda07.zip).  
 
 Installing this driver fixes some bugs in the inbuilt serial drivers on the Atari, and makes the connection more reliable.  
 
