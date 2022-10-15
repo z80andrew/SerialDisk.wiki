@@ -8,7 +8,7 @@
 ## Prerequisites
 Software
 * [SerialDisk PC binaries](https://github.com/z80andrew/SerialDisk/releases)
-* SERDISK3.TOS Atari ST binary (included with SerialDisk binaries)
+* SERDISK3.TOS Atari ST binary (included with SerialDisk download)
 
 Hardware
 * An Atari computer running TOS with an available serial port
