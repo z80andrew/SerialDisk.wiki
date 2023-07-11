@@ -10,5 +10,7 @@ TOS can accept drive letters from A-P. Mounting a drive with a "higher" letter w
 
 ### Reset-proof applications
 There is lots of good documentation on the internet describing how warm-reset-proof application work, but I couldn't find a simple example. 
+
 Thanks to TOS disassembly efforts, the [relevant code in TOS](https://github.com/sarnau/AtariSTRomListings/blob/master/TOS206,206STBook,206.asm#L2753) can now be found online. 
-I've created [reset-proof example code](./res/files/Atari_ST_serial_port_upgrade.zip) which can run in Easy68K.
+
+I've created [reset-proof example code](./res/files/atari_st_resapps.X68) which can run in Easy68K.
